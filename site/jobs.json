@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T22:54:50.392Z",
+ "updated": "2026-11-28T21:53:00.015Z",
  "regions": [
   {
    "id": "socal",
@@ -402,14 +402,14 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 12,
+   "total": 11,
    "listed": 6
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 30,
+   "total": 25,
    "listed": 3
   },
   {
@@ -423,14 +423,14 @@
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
    "ok": true,
-   "total": 8,
+   "total": 6,
    "listed": 0
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
    "ok": true,
-   "total": 10,
+   "total": 9,
    "listed": 3
   },
   {
@@ -444,7 +444,7 @@
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
    "ok": true,
-   "total": 9,
+   "total": 5,
    "listed": 1
   },
   {
@@ -458,7 +458,7 @@
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
    "ok": true,
-   "total": 4,
+   "total": 2,
    "listed": 0
   },
   {
@@ -472,7 +472,7 @@
    "id": "inglewood",
    "name": "City of Inglewood",
    "ok": true,
-   "total": 4,
+   "total": 3,
    "listed": 0
   },
   {
@@ -486,14 +486,14 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 214,
+   "total": 207,
    "listed": 23
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
    "ok": true,
-   "total": 34,
+   "total": 33,
    "listed": 4
   },
   {
@@ -570,7 +570,7 @@
    "id": "paloalto",
    "name": "City of Palo Alto",
    "ok": true,
-   "total": 11,
+   "total": 9,
    "listed": 0
   },
   {
@@ -584,8 +584,8 @@
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
    "ok": true,
-   "total": 7,
-   "listed": 1
+   "total": 20,
+   "listed": 0
   },
   {
    "id": "vallejo",
@@ -612,14 +612,14 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 43,
+   "total": 42,
    "listed": 1
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 82,
+   "total": 81,
    "listed": 0
   },
   {
@@ -703,14 +703,14 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 8,
+   "total": 6,
    "listed": 3
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 41,
+   "total": 40,
    "listed": 12
   }
  ],
@@ -857,31 +857,6 @@
    ],
    "core": true,
    "region": "socal",
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "sunnyvale:5514550",
-   "agency": "sunnyvale",
-   "title": "Civil Engineering Technician I/II/III - Capital Projects Engineering- CPE",
-   "department": "Transportation and Public Works",
-   "location": "MSCS-69 Stony Circle Santa Rosa",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 97963,
-    "max": 118961,
-    "interval": "year"
-   },
-   "posted": "2026-11-05",
-   "closes": "2026-11-29",
-   "url": "https://www.governmentjobs.com/careers/srcity/jobs/5514550-0",
-   "summary": "THE CITY OF SANTA ROSA IS HIRING MULTIPLE CIVIL ENGINEERING TECHNICIANS! THIS IS AN EXCITING OPPORTUNITY FOR THOSE SEEKING TO APPLY THEIR TECHNICAL EXPERTISE IN A DYNAMIC CAREER PROVIDING CRITICAL SERVICES TO OUR LOCAL COMMUNITY! The City of Santa Rosa is committed to building a workforce reflective of our community and establishing a lasting culture of equity and belonging within our organization",
-   "internalOnly": false,
-   "categories": [
-    "engineering",
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
    "firstSeen": "2026-11-27"
   },
   {
