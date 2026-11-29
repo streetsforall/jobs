@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:53:00.015Z",
+ "updated": "2026-11-29T21:55:11.705Z",
  "regions": [
   {
    "id": "socal",
@@ -402,7 +402,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 11,
+   "total": 10,
    "listed": 6
   },
   {
@@ -465,7 +465,7 @@
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
    "ok": true,
-   "total": 33,
+   "total": 32,
    "listed": 5
   },
   {
@@ -626,7 +626,7 @@
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 70,
+   "total": 71,
    "listed": 0
   },
   {
@@ -710,8 +710,8 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 40,
-   "listed": 12
+   "total": 38,
+   "listed": 11
   }
  ],
  "jobs": [
@@ -1904,30 +1904,6 @@
    "closes": "2026-12-11",
    "url": "https://www.governmentjobs.com/careers/vtasantaclara/jobs/5521222-0",
    "summary": "VTA's Planning Division is seeking qualified candidates for the position of Transit Service Planning Manager! Help shape how more than four million residents and visitors move through Silicon Valley by leading transit service planning for one of the Bay Area’s largest multimodal transit networks. Planning Division VTA’s Planning Division includes approximately 80 staff across four functional areas",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-09"
-  },
-  {
-   "id": "caltrans:538408",
-   "agency": "caltranshq",
-   "title": "SENIOR TRANSPORTATION ELECTRICAL ENGINEER (SPECIALIST)",
-   "department": "",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-09",
-   "closes": "2026-11-28",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538408",
-   "summary": "",
    "internalOnly": false,
    "categories": [
     "engineering"
