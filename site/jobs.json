@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:55:11.705Z",
+ "updated": "2026-12-01T05:00:17.936Z",
  "regions": [
   {
    "id": "socal",
@@ -374,14 +374,14 @@
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 416,
+   "total": 412,
    "listed": 6
   },
   {
    "id": "metro",
    "name": "LA Metro",
    "ok": true,
-   "total": 16,
+   "total": 14,
    "listed": 3
   },
   {
@@ -402,8 +402,8 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 10,
-   "listed": 6
+   "total": 9,
+   "listed": 5
   },
   {
    "id": "longbeach",
@@ -423,7 +423,7 @@
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
    "ok": true,
-   "total": 6,
+   "total": 5,
    "listed": 0
   },
   {
@@ -444,8 +444,8 @@
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
    "ok": true,
-   "total": 5,
-   "listed": 1
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "weho",
@@ -465,29 +465,29 @@
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
    "ok": true,
-   "total": 32,
+   "total": 31,
    "listed": 5
   },
   {
    "id": "inglewood",
    "name": "City of Inglewood",
    "ok": true,
-   "total": 3,
+   "total": 9,
    "listed": 0
   },
   {
    "id": "lbtransit",
    "name": "Long Beach Transit",
    "ok": true,
-   "total": 4,
+   "total": 1,
    "listed": 0
   },
   {
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 207,
-   "listed": 23
+   "total": 193,
+   "listed": 15
   },
   {
    "id": "oakland",
@@ -500,7 +500,7 @@
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 49,
+   "total": 48,
    "listed": 2
   },
   {
@@ -514,8 +514,8 @@
    "id": "emeryville",
    "name": "City of Emeryville",
    "ok": true,
-   "total": 10,
-   "listed": 1
+   "total": 9,
+   "listed": 0
   },
   {
    "id": "berkeley",
@@ -563,7 +563,7 @@
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
    "ok": true,
-   "total": 2,
+   "total": 3,
    "listed": 0
   },
   {
@@ -577,29 +577,29 @@
    "id": "mountainview",
    "name": "City of Mountain View",
    "ok": true,
-   "total": 7,
+   "total": 6,
    "listed": 0
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
    "ok": true,
-   "total": 20,
+   "total": 18,
    "listed": 0
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
    "ok": true,
-   "total": 6,
+   "total": 7,
    "listed": 0
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
    "ok": true,
-   "total": 7,
-   "listed": 1
+   "total": 5,
+   "listed": 0
   },
   {
    "id": "petaluma",
@@ -612,21 +612,21 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 42,
+   "total": 43,
    "listed": 1
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 81,
+   "total": 82,
    "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 71,
+   "total": 68,
    "listed": 0
   },
   {
@@ -654,29 +654,29 @@
    "id": "napa",
    "name": "County of Napa",
    "ok": true,
-   "total": 13,
+   "total": 17,
    "listed": 0
   },
   {
    "id": "bart",
    "name": "BART",
    "ok": true,
-   "total": 17,
+   "total": 21,
    "listed": 0
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
    "ok": true,
-   "total": 7,
-   "listed": 2
+   "total": 8,
+   "listed": 1
   },
   {
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 6,
-   "listed": 1
+   "total": 5,
+   "listed": 2
   },
   {
    "id": "actransit",
@@ -689,14 +689,14 @@
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
    "ok": true,
-   "total": 14,
-   "listed": 7
+   "total": 12,
+   "listed": 5
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
    "ok": true,
-   "total": 11,
+   "total": 10,
    "listed": 2
   },
   {
@@ -711,10 +711,30 @@
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
    "total": 38,
-   "listed": 11
+   "listed": 10
   }
  ],
  "jobs": [
+  {
+   "id": "mtc:231",
+   "agency": "mtc",
+   "title": "Tolling Communications and Outreach Manager",
+   "department": "",
+   "location": "San Francisco, CA, United States",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-11-30",
+   "closes": null,
+   "url": "https://iazcqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-11-30"
+  },
   {
    "id": "metro:5562195",
    "agency": "metro",
@@ -960,7 +980,7 @@
     "interval": "month"
    },
    "posted": "2026-11-24",
-   "closes": "2026-12-04",
+   "closes": "2026-12-18",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541014",
    "summary": "",
    "internalOnly": false,
@@ -1517,26 +1537,6 @@
    "firstSeen": "2026-11-16"
   },
   {
-   "id": "sf:3743990016855676",
-   "agency": "sf",
-   "title": "Senior Engineer - Transportation - Citywide (5211) - (C00485)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016855676",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-14"
-  },
-  {
    "id": "goldengate:5545089",
    "agency": "goldengate",
    "title": "Ferry Maintenance Planner",
@@ -1561,194 +1561,6 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "id": "sf:3743990016854336",
-   "agency": "sf",
-   "title": "Senior Landscape Architect - Citywide (5211) - (C00486)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016854336",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "sf:3743990016852166",
-   "agency": "sf",
-   "title": "Engineer - Transportation - Citywide (5241) - (C00493)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016852166",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "sf:3743990016848906",
-   "agency": "sf",
-   "title": "Associate Engineer - Environmental- Citywide (5207) - (C00476)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016848906",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "sf:3743990016848786",
-   "agency": "sf",
-   "title": "Associate Engineer - Electrical - Citywide (5207) - (C00475)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016848786",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "sf:3743990016848676",
-   "agency": "sf",
-   "title": "Associate Engineer - Mechanical - Citywide (5207) - (C00477)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016848676",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "sf:3743990016848556",
-   "agency": "sf",
-   "title": "Associate Engineer - Transportation - Citywide (5207) - (C00478)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016848556",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "sf:3743990016848186",
-   "agency": "sf",
-   "title": "Associate Engineer - Civil - Citywide (5207) - (C00474)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-13",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016848186",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "caltrans:538804",
-   "agency": "caltranshq",
-   "title": "Construction Contract Scheduling Branch Chief",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-12",
-   "closes": "2026-11-29",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538804",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-13"
-  },
-  {
-   "id": "caltrans:538693",
-   "agency": "caltrans7",
-   "title": "RESIDENT ENGINEER",
-   "department": "SENIOR TRANSPORTATION ELECTRICAL ENGINEER (SUPERVISOR)",
-   "location": "Los Angeles County",
-   "jobType": "Limited Term Fulltime, In Office",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-12",
-   "closes": "2026-11-29",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538693",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-12"
-  },
-  {
    "id": "caltrans:538786",
    "agency": "caltranshq",
    "title": "Complete Streets Liaison",
@@ -1763,6 +1575,30 @@
    "posted": "2026-11-12",
    "closes": "2026-12-14",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538786",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-11-12"
+  },
+  {
+   "id": "caltrans:538673",
+   "agency": "caltranshq",
+   "title": "Statewide Maintenance Stormwater Coordinator",
+   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-11-12",
+   "closes": "2026-12-06",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538673",
    "summary": "",
    "internalOnly": false,
    "categories": [
@@ -1811,30 +1647,6 @@
    "posted": "2026-11-12",
    "closes": "2026-12-14",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538756",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "id": "caltrans:538673",
-   "agency": "caltranshq",
-   "title": "Statewide Maintenance Stormwater Coordinator",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-12",
-   "closes": "2026-12-06",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538673",
    "summary": "",
    "internalOnly": false,
    "categories": [
@@ -1973,79 +1785,6 @@
    "firstSeen": "2026-11-07"
   },
   {
-   "id": "samtrans:5536126",
-   "agency": "samtrans",
-   "title": "Manager, Bus Transportation",
-   "department": "Bus Operations",
-   "location": "San Carlos, CA [South Base]",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 143142,
-    "max": 200398,
-    "interval": "year"
-   },
-   "posted": "2026-11-06",
-   "closes": "2026-11-29",
-   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5536126-0",
-   "summary": "The Manager, Bus Transportation reports to the Director, Bus Transportation, and is responsible for overseeing bus transportation services for San Mateo County Transit District (SamTrans).",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "santarosa:5514550",
-   "agency": "santarosa",
-   "title": "Civil Engineering Technician I/II/III - Capital Projects Engineering- CPE",
-   "department": "Transportation and Public Works",
-   "location": "MSCS-69 Stony Circle Santa Rosa",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 97963,
-    "max": 118961,
-    "interval": "year"
-   },
-   "posted": "2026-11-05",
-   "closes": "2026-11-29",
-   "url": "https://www.governmentjobs.com/careers/srcity/jobs/5514550-0",
-   "summary": "THE CITY OF SANTA ROSA IS HIRING MULTIPLE CIVIL ENGINEERING TECHNICIANS! THIS IS AN EXCITING OPPORTUNITY FOR THOSE SEEKING TO APPLY THEIR TECHNICAL EXPERTISE IN A DYNAMIC CAREER PROVIDING CRITICAL SERVICES TO OUR LOCAL COMMUNITY! The City of Santa Rosa is committed to building a workforce reflective of our community and establishing a lasting culture of equity and belonging within our organization",
-   "internalOnly": false,
-   "categories": [
-    "engineering",
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "samtrans:5539811",
-   "agency": "samtrans",
-   "title": "Director, Government & Community Affairs",
-   "department": "Rail",
-   "location": "Millbrae, CA",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 191823,
-    "max": 268553,
-    "interval": "year"
-   },
-   "posted": "2026-11-04",
-   "closes": "2026-11-29",
-   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5539811-0",
-   "summary": "The Director, Government and Community Affairs (GCA) reports to the Caltrain Chief of Staff and is responsible for the strategic development and management of government and community relations for Peninsula Corridor Joint Powers Board (Caltrain). The Director of GCA oversees and provides directions to the Managers of Caltrain Government and Community Affairs, Caltrain External Affairs Manager and",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "id": "caltrans:537883",
    "agency": "caltrans4",
    "title": "Community Planner",
@@ -2138,30 +1877,6 @@
     "pm"
    ],
    "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "emeryville:5534483",
-   "agency": "emeryville",
-   "title": "Senior Civil Engineer",
-   "department": "Public Works",
-   "location": "Emeryville City Hall",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 153462.4,
-    "max": 186495.4,
-    "interval": "year"
-   },
-   "posted": "2026-10-29",
-   "closes": "2026-11-30",
-   "url": "https://www.governmentjobs.com/careers/emeryville/jobs/5534483-0",
-   "summary": "Under direction of the Public Works Director organizes, schedules, and coordinates engineering and construction functions within the Public Works Department; provides technical guidance and day-to-day direction to assigned engineering staff; performs professional and technical engineering work on a variety of projects associated with design, construction, and traffic engineering programs; performs",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-06"
   },
@@ -2330,30 +2045,6 @@
     "engineering"
    ],
    "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "vta:5458617",
-   "agency": "vta",
-   "title": "SENIOR CONSTRUCTION INSPECTOR",
-   "department": "Finance & Budget",
-   "location": "San Jose, CA 95134-1927",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 111192.12,
-    "max": 144560.52,
-    "interval": "year"
-   },
-   "posted": "2026-09-17",
-   "closes": "2026-11-29",
-   "url": "https://www.governmentjobs.com/careers/vtasantaclara/jobs/5458617-0",
-   "summary": "Senior Construction Inspector – Prevailing Wage Specialist VTA’s Procurement, Contract and Business Development Department is seeking a Senior Construction Inspector – Prevailing Wage Specialist to oversee and support the administration, monitoring, and enforcement of prevailing wage and labor compliance requirements for public works and construction contracts. This position plays a key role in en",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-06"
   },
@@ -2685,30 +2376,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "culvercity:5537114",
-   "agency": "culvercity",
-   "title": "Assistant Engineer (Transportation Engineering)",
-   "department": "Public Works",
-   "location": "City Hall, 9770 Culver Boulevard, Culver City, CA 90232",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 42.75,
-    "max": 52.18,
-    "interval": "hour"
-   },
-   "posted": "2026-11-02",
-   "closes": "2026-11-30",
-   "url": "https://www.governmentjobs.com/careers/culvercity/jobs/5537114-0",
-   "summary": "Culver City is a Charter City incorporated in 1917, and is a destination filled with outdoor cafes, unique shops and galleries opening onto pedestrian-friendly boulevards. Culver City has dedicated staff of approximately 800 employees with an overall operating budget of over $370 million. The City provides a full range of municipal services including Fire, Police, Housing & Human Services, Plannin",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-05"
   },
   {
    "id": "torrance:5510021",
