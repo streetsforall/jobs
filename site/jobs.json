@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:00:17.936Z",
+ "updated": "2026-12-02T12:39:54.692Z",
  "regions": [
   {
    "id": "socal",
@@ -366,107 +366,93 @@
   {
    "id": "lacity",
    "name": "City of Los Angeles",
-   "ok": true,
-   "total": 51,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
-   "ok": true,
-   "total": 412,
-   "listed": 6
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "metro",
    "name": "LA Metro",
-   "ok": true,
-   "total": 14,
-   "listed": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
-   "ok": true,
-   "total": 5,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
-   "ok": true,
-   "total": 1,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 9,
-   "listed": 5
+   "total": 7,
+   "listed": 4
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
-   "ok": true,
-   "total": 25,
-   "listed": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
-   "ok": true,
-   "total": 19,
-   "listed": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
-   "ok": true,
-   "total": 5,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
-   "ok": true,
-   "total": 9,
-   "listed": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
-   "ok": true,
-   "total": 10,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
-   "ok": true,
-   "total": 3,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
-   "ok": true,
-   "total": 0,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
-   "ok": true,
-   "total": 2,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
-   "ok": true,
-   "total": 31,
-   "listed": 5
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "inglewood",
@@ -486,190 +472,164 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 193,
+   "total": 185,
    "listed": 15
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
-   "ok": true,
-   "total": 33,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sanjose",
    "name": "City of San José",
-   "ok": true,
-   "total": 48,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
-   "ok": true,
-   "total": 42,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "emeryville",
    "name": "City of Emeryville",
-   "ok": true,
-   "total": 9,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
-   "ok": true,
-   "total": 18,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "fremont",
    "name": "City of Fremont",
-   "ok": true,
-   "total": 16,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
-   "ok": true,
-   "total": 13,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "alameda",
    "name": "City of Alameda",
-   "ok": true,
-   "total": 18,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "richmond",
    "name": "City of Richmond",
-   "ok": true,
-   "total": 15,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "concord",
    "name": "City of Concord",
-   "ok": true,
-   "total": 20,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
-   "ok": true,
-   "total": 3,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "paloalto",
    "name": "City of Palo Alto",
-   "ok": true,
-   "total": 9,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "mountainview",
    "name": "City of Mountain View",
-   "ok": true,
-   "total": 6,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
-   "ok": true,
-   "total": 18,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
-   "ok": true,
-   "total": 7,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
-   "ok": true,
-   "total": 5,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "petaluma",
    "name": "City of Petaluma",
-   "ok": true,
-   "total": 3,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
-   "ok": true,
-   "total": 43,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
-   "ok": true,
-   "total": 82,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
-   "ok": true,
-   "total": 68,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "marin",
    "name": "County of Marin",
-   "ok": true,
-   "total": 28,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
-   "ok": true,
-   "total": 32,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "solano",
    "name": "County of Solano",
-   "ok": true,
-   "total": 60,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "napa",
    "name": "County of Napa",
-   "ok": true,
-   "total": 17,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "bart",
    "name": "BART",
-   "ok": true,
-   "total": 21,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
-   "ok": true,
-   "total": 8,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "mtc",
@@ -681,40 +641,61 @@
   {
    "id": "actransit",
    "name": "AC Transit",
-   "ok": true,
-   "total": 7,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
-   "ok": true,
-   "total": 12,
-   "listed": 5
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
-   "ok": true,
-   "total": 10,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 6,
+   "total": 7,
    "listed": 3
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 38,
-   "listed": 10
+   "total": 36,
+   "listed": 9
   }
  ],
  "jobs": [
+  {
+   "id": "caltrans:540767",
+   "agency": "caltrans4",
+   "title": "Field Survey Crew Chief",
+   "department": "TRANSPORTATION SURVEYOR PARTY CHIEF (CALTRANS)",
+   "location": "Alameda County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 10198,
+    "max": 12761,
+    "interval": "month"
+   },
+   "posted": "2026-12-01",
+   "closes": "2026-12-31",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540767",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-02"
+  },
   {
    "id": "mtc:231",
    "agency": "mtc",
@@ -1285,30 +1266,6 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "caltrans:536805",
-   "agency": "caltranshq",
-   "title": "Maintenance Complete Streets Inventory Coordinator",
-   "department": "CALTRANS MAINTENANCE SUPERVISOR",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 5401,
-    "max": 7032,
-    "interval": "month"
-   },
-   "posted": "2026-10-26",
-   "closes": "2026-11-30",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=536805",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-19"
-  },
-  {
    "id": "sf:3743990016946036",
    "agency": "sf",
    "title": "Principal Intelligent Transportation Systems Engineer– Administration Division – SF Municipal Transportation Agency (9976)",
@@ -1487,30 +1444,6 @@
    "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-17"
-  },
-  {
-   "id": "sanjose:5548361",
-   "agency": "sanjose",
-   "title": "Student Intern/Graduate Student Intern (Part-Time) - Department of Transportation",
-   "department": "Transportation",
-   "location": "San Jose Metropolitan Area",
-   "jobType": "Part-Time",
-   "salary": {
-    "min": 16.33,
-    "max": 31.22,
-    "interval": "hour"
-   },
-   "posted": "2026-11-16",
-   "closes": "2026-11-30",
-   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5548361-0",
-   "summary": "The Department of Transportation (DOT) plans, develops, operates, and maintains transportation facilities, services, and related systems which contribute to the livability and economic health of the City. We comprise a team of more than 500 people ready to serve the needs of our residents to improve the efficiency and safety of San José streets. We are an energetic and innovative team that is impr",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-16"
   },
   {
    "id": "caltrans:539029",
@@ -1809,30 +1742,6 @@
    "firstSeen": "2026-11-06"
   },
   {
-   "id": "caltrans:537901",
-   "agency": "caltrans4",
-   "title": "District Hydraulics Engineer (Specialist)",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Alameda County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-04",
-   "closes": "2026-11-30",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=537901",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "id": "caltrans:538011",
    "agency": "caltranshq",
    "title": "Construction Storm Water Coordinator",
@@ -1901,54 +1810,6 @@
     "engineering"
    ],
    "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "caltrans:537087",
-   "agency": "caltrans7",
-   "title": "Local Development Review Coordinator",
-   "department": "ASSOCIATE TRANSPORTATION PLANNER",
-   "location": "Los Angeles County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 7328,
-    "max": 9178,
-    "interval": "month"
-   },
-   "posted": "2026-10-28",
-   "closes": "2026-11-30",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=537087",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "santaclaracounty:5522235",
-   "agency": "santaclaracounty",
-   "title": "Senior Civil Engineer",
-   "department": "County-Wide Recruitment",
-   "location": "Throughout the County of Santa Clara",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 77.935,
-    "max": 94.974,
-    "interval": "hour"
-   },
-   "posted": "2026-10-28",
-   "closes": "2026-11-30",
-   "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5522235-0",
-   "summary": "Under direction, to have charge of varied and difficult engineering work involving the supervision of professional engineers and others engaged in a variety of engineering activities, such as the planning and design of roads and bridges, special studies or services, and other public works projects.",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-06"
   },
@@ -2420,30 +2281,6 @@
    "internalOnly": false,
    "categories": [
     "gis"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "id": "glendale:5507756",
-   "agency": "glendale",
-   "title": "Director of Communications & Community Relations",
-   "department": "Management Services Department",
-   "location": "613 E. Broadway, Room 100, Glendale",
-   "jobType": "Salaried - Full-time",
-   "salary": {
-    "min": 12533.57,
-    "max": 18223.81,
-    "interval": "month"
-   },
-   "posted": "2026-10-19",
-   "closes": "2026-11-30",
-   "url": "https://www.governmentjobs.com/careers/glendaleca/jobs/5507756-0",
-   "summary": "OPEN EXAMINATION - ONE YEAR PROBATIONARY PERIOD Job Description:. Under the direction of the City Manager, this position leads citywide communications and community engagement — including internal/external communications, media relations, and messaging consistency across departments. The position builds and maintains partnerships with stakeholders, directs community outreach and civic events, over",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
    ],
    "core": false,
    "region": "socal",
