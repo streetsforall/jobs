@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:39:54.692Z",
+ "updated": "2026-12-03T16:51:39.897Z",
  "regions": [
   {
    "id": "socal",
@@ -397,7 +397,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 7,
+   "total": 8,
    "listed": 4
   },
   {
@@ -473,7 +473,7 @@
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
    "total": 185,
-   "listed": 15
+   "listed": 16
   },
   {
    "id": "oakland",
@@ -660,18 +660,62 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 7,
-   "listed": 3
+   "total": 8,
+   "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 36,
+   "total": 35,
    "listed": 9
   }
  ],
  "jobs": [
+  {
+   "id": "sf:3743990017203116",
+   "agency": "sf",
+   "title": "Assistant Construction Inspector-Public Works (6317) ",
+   "department": "Public Works",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-02",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017203116",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "id": "caltrans:540737",
+   "agency": "caltrans4",
+   "title": "Strategic Investment Planning Senior",
+   "department": "SENIOR TRANSPORTATION PLANNER",
+   "location": "Alameda County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 8678,
+    "max": 10783,
+    "interval": "month"
+   },
+   "posted": "2026-12-02",
+   "closes": "2027-01-01",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540737",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-03"
+  },
   {
    "id": "caltrans:540767",
    "agency": "caltrans4",
@@ -1554,7 +1598,7 @@
     "interval": "month"
    },
    "posted": "2026-11-12",
-   "closes": "2026-12-02",
+   "closes": "2026-12-18",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538743",
    "summary": "",
    "internalOnly": false,
