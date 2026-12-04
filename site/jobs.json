@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:51:39.897Z",
+ "updated": "2026-12-04T22:11:01.423Z",
  "regions": [
   {
    "id": "socal",
@@ -397,7 +397,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "listed": 4
   },
   {
@@ -472,8 +472,8 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 185,
-   "listed": 16
+   "total": 198,
+   "listed": 17
   },
   {
    "id": "oakland",
@@ -660,18 +660,162 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 8,
-   "listed": 4
+   "total": 13,
+   "listed": 5
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 35,
-   "listed": 9
+   "total": 30,
+   "listed": 8
   }
  ],
  "jobs": [
+  {
+   "id": "caltrans:541799",
+   "agency": "caltrans4",
+   "title": "Capital Finance & Project Control Branch Chief",
+   "department": "SUPERVISOR I",
+   "location": "Alameda County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 7172,
+    "max": 8910,
+    "interval": "month"
+   },
+   "posted": "2026-12-04",
+   "closes": "2026-12-14",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541799",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "sf:3743990017236926",
+   "agency": "sf",
+   "title": "Senior Administrative Analyst (1823)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-03",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017236926",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "sf:3743990017233774",
+   "agency": "sf",
+   "title": "PermitSF Permitting Transformation Lead (1054 Technology Analyst/Designer – Principal)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-03",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233774",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "sf:3743990017234026",
+   "agency": "sf",
+   "title": "PermitSF Training & Change Management Lead (1054 Technology Analyst/Designer – Principal)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-03",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017234026",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "sf:3743990017233896",
+   "agency": "sf",
+   "title": "PermitSF Permitting Transformation Senior Specialist (1053 Technology Analyst/Designer-Senior)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-03",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233896",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "sf:3743990017233691",
+   "agency": "sf",
+   "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-03",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233691",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "sf:3743990017233451",
+   "agency": "sf",
+   "title": "PermitSF Process Improvement Specialist (1823 Senior Administrative Analyst)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-03",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233451",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-04"
+  },
   {
    "id": "sf:3743990017203116",
    "agency": "sf",
@@ -1089,106 +1233,6 @@
    "firstSeen": "2026-11-23"
   },
   {
-   "id": "sf:3743990017005526",
-   "agency": "sf",
-   "title": "PermitSF Permitting Transformation Lead (1054 Technology Analyst/Designer – Principal)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-20",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017005526",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-20"
-  },
-  {
-   "id": "sf:3743990017004620",
-   "agency": "sf",
-   "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-20",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017004620",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-20"
-  },
-  {
-   "id": "sf:3743990017005256",
-   "agency": "sf",
-   "title": "PermitSF Permitting Transformation Senior Specialist (1053 Technology Analyst/Designer-Senior)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-20",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017005256",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-20"
-  },
-  {
-   "id": "sf:3743990017004254",
-   "agency": "sf",
-   "title": "PermitSF Training & Change Management Lead (1054 Technology Analyst/Designer – Principal)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-20",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017004254",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-20"
-  },
-  {
-   "id": "sf:3743990017000096",
-   "agency": "sf",
-   "title": "PermitSF Process Improvement Specialist (1823 Senior Administrative Analyst)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-20",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017000096",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-20"
-  },
-  {
    "id": "metro:5555531",
    "agency": "metro",
    "title": "SENIOR MANAGER, TRANSPORTATION OPERATIONS",
@@ -1488,30 +1532,6 @@
    "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-17"
-  },
-  {
-   "id": "caltrans:539029",
-   "agency": "caltranshq",
-   "title": "Resiliency Planner",
-   "department": "ASSOCIATE TRANSPORTATION PLANNER",
-   "location": "Sacramento County",
-   "jobType": "Limited Term Fulltime, Hybrid",
-   "salary": {
-    "min": 7328,
-    "max": 9178,
-    "interval": "month"
-   },
-   "posted": "2026-11-16",
-   "closes": "2026-12-03",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539029",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-16"
   },
   {
    "id": "goldengate:5545089",
