@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:11:01.423Z",
+ "updated": "2026-12-05T21:59:46.772Z",
  "regions": [
   {
    "id": "socal",
@@ -366,93 +366,107 @@
   {
    "id": "lacity",
    "name": "City of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 47,
+   "listed": 2
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 417,
+   "listed": 7
   },
   {
    "id": "metro",
    "name": "LA Metro",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 19,
+   "listed": 4
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 0
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 9,
-   "listed": 4
+   "total": 6,
+   "listed": 3
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 24,
+   "listed": 3
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 21,
+   "listed": 3
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 1
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 2
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 12,
+   "listed": 0
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 31,
+   "listed": 5
   },
   {
    "id": "inglewood",
@@ -465,171 +479,197 @@
    "id": "lbtransit",
    "name": "Long Beach Transit",
    "ok": true,
-   "total": 1,
+   "total": 2,
    "listed": 0
   },
   {
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 198,
-   "listed": 17
+   "total": 183,
+   "listed": 16
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 33,
+   "listed": 5
   },
   {
    "id": "sanjose",
    "name": "City of San José",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 41,
+   "listed": 1
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 42,
+   "listed": 1
   },
   {
    "id": "emeryville",
    "name": "City of Emeryville",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 9,
+   "listed": 0
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 1
   },
   {
    "id": "fremont",
    "name": "City of Fremont",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 4
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 13,
+   "listed": 4
   },
   {
    "id": "alameda",
    "name": "City of Alameda",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 17,
+   "listed": 0
   },
   {
    "id": "richmond",
    "name": "City of Richmond",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 13,
+   "listed": 0
   },
   {
    "id": "concord",
    "name": "City of Concord",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 21,
+   "listed": 1
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "paloalto",
    "name": "City of Palo Alto",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 0
   },
   {
    "id": "mountainview",
    "name": "City of Mountain View",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 0
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 0
   },
   {
    "id": "petaluma",
    "name": "City of Petaluma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 33,
+   "listed": 1
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 80,
+   "listed": 1
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 64,
+   "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 32,
+   "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 29,
+   "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 60,
+   "listed": 2
   },
   {
    "id": "napa",
    "name": "County of Napa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 0
   },
   {
    "id": "bart",
    "name": "BART",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 19,
+   "listed": 0
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 1
   },
   {
    "id": "mtc",
@@ -641,37 +681,232 @@
   {
    "id": "actransit",
    "name": "AC Transit",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 2
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 5
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 10,
+   "listed": 2
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 13,
-   "listed": 5
+   "total": 11,
+   "listed": 3
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 30,
-   "listed": 8
+   "total": 29,
+   "listed": 7
   }
  ],
  "jobs": [
+  {
+   "id": "santamonica:5561483",
+   "agency": "santamonica",
+   "title": "TRANSPORTATION PLANNING ASSISTANT",
+   "department": "Public Works",
+   "location": "City of Santa Monica",
+   "jobType": "Full-Time Regular",
+   "salary": {
+    "min": 45.01,
+    "max": 55.56,
+    "interval": "hour"
+   },
+   "posted": "2026-12-04",
+   "closes": "2026-12-18",
+   "url": "https://www.governmentjobs.com/careers/santamonica/jobs/5561483-0",
+   "summary": "Performs professional transportation planning duties in the planning, development and implementation of the City’s comprehensive transportation, traffic circulation, and public parking systems.",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "oakland:5563919",
+   "agency": "oakland",
+   "title": "Assistant Director, Department of Transportation",
+   "department": "Department of Transportation",
+   "location": "Oakland",
+   "jobType": "Full Time Exempt from Civil Service",
+   "salary": {
+    "min": 16691.82,
+    "max": 20492.67,
+    "interval": "month"
+   },
+   "posted": "2026-12-04",
+   "closes": "2026-12-17",
+   "url": "https://www.governmentjobs.com/careers/oaklandca/jobs/5563919-0",
+   "summary": "The City of Oakland is an equal-opportunity employer that values workforce diversity, inclusion, and equity. Oakland has a long history of activism around issues of justice and equity. Both oppression and this resistance to oppression have shaped the city’s historical roots and the lives of its residents to this day. As public servants in one of the most diverse cities in the nation, we strive to ",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "metro:5568429",
+   "agency": "metro",
+   "title": "DEPUTY EXECUTIVE OFFICER, PROJECT MANAGEMENT (ZEB CHARGING INFRASTRUCTURE)",
+   "department": "PROGRAM MANAGEMENT",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 164382.4,
+    "max": 247769.6,
+    "interval": "year"
+   },
+   "posted": "2026-12-03",
+   "closes": "2026-12-17",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5568429-0",
+   "summary": "Plans, directs, and manages diverse teams and major projects within Metro, including large capital projects or management of other types of large projects or programs. Position Overview: The Deputy Executive Officer, Project Management will lead a Program Management team responsible for upgrading Metro Facilities to support the battery electric bus fleet on behalf of Metro Operations and will be i",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "actransit:5500936",
+   "agency": "actransit",
+   "title": "Transportation Planner",
+   "department": "Planning & Engineering",
+   "location": "General Office, Downtown Oakland",
+   "jobType": "Regular Full Time",
+   "salary": {
+    "min": 109110,
+    "max": 130288,
+    "interval": "year"
+   },
+   "posted": "2026-12-03",
+   "closes": "2026-12-11",
+   "url": "https://www.governmentjobs.com/careers/actransit/jobs/5500936-0",
+   "summary": "AC Transit is actively recruiting for a Transportation Planner in the Service Development Department. Under direction, this position, participates in a variety of projects, studies, and analyses in support of the District’s transportation planning programs and activities. This is the experienced level within the Transportation Planner series. There are four (4) levels within the Transportation Pla",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "actransit:5434702",
+   "agency": "actransit",
+   "title": "Project Manager II (Capital Projects)",
+   "department": "Planning & Engineering",
+   "location": "General Office, Downtown Oakland",
+   "jobType": "Regular Full Time",
+   "salary": {
+    "min": 144503,
+    "max": 172570,
+    "interval": "year"
+   },
+   "posted": "2026-12-03",
+   "closes": "2026-12-17",
+   "url": "https://www.governmentjobs.com/careers/actransit/jobs/5434702-0",
+   "summary": "AC Transit is seeking a qualified Project Manager II (Capital Projects) to work in the Planning and Engineering department. Under general direction, this position, serves as project manager for complex projects and activities. This is the advanced level within the Project Manager series. There are four (4) levels within the Project Manager series, which are distinguished from one another by the te",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "lacounty:5156864",
+   "agency": "lacounty",
+   "title": "CAPITAL PROJECTS MANAGER, PUBLIC WORKS",
+   "department": "PUBLIC WORKS",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 10767.92,
+    "max": 13744.82,
+    "interval": "month"
+   },
+   "posted": "2026-12-02",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5156864-0",
+   "summary": "EXAM NUMBER C4141H FILING PERIOD The application filing period will begin on Thursday, December 3, 2026, at 8:00 a.m. Pacific Time (PT)–Continuous. We will keep accepting applications until the position is filled. The application window may close unexpectedly once we have enough qualified candidates. TYPE OF RECRUITMENT We welcome applications from anyone. Why work for us? With almost 10 million r",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "santaclaracounty:5548370",
+   "agency": "santaclaracounty",
+   "title": "Assistant Planner",
+   "department": "County-Wide Recruitment",
+   "location": "Throughout the County of Santa Clara",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 44.248,
+    "max": 53.57,
+    "interval": "hour"
+   },
+   "posted": "2026-12-02",
+   "closes": "2026-12-16",
+   "url": "https://www.governmentjobs.com/careers/santaclara/jobs/5548370-0",
+   "summary": "Initially under close supervision, to provide service to the public and permit applicants, to assist in the review and processing of development applications for cities, agencies, and other county departments, to assist in planning studies, feasibility studies, master plans and concept plans, to assist in the research and analysis of planning data, and to assist in the administration of zoning, pl",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "sanmateocounty:5566766",
+   "agency": "sanmateocounty",
+   "title": "Communication Specialist (Limited Term)",
+   "department": "Department of Emergency Management",
+   "location": "County of San Mateo",
+   "jobType": "Limited Term",
+   "salary": {
+    "min": 58.9,
+    "max": 73.63,
+    "interval": "hour"
+   },
+   "posted": "2026-12-02",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/sanmateo/jobs/5566766-0",
+   "summary": "San Mateo County Emergency Management (SMC EM) invites qualified candidates to join a team that serves 775,000 residents across 20 cities and 18 unincorporated areas. On September 21, 2026, Governor Newsom proclaimed a statewide state of emergency to prepare California for a potentially historic El Niño season, and San Mateo County has since proclaimed a local emergency. In response, SMC EM is add",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-05"
+  },
   {
    "id": "caltrans:541799",
    "agency": "caltrans4",
@@ -1330,30 +1565,6 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "caltrans:539274",
-   "agency": "caltrans7",
-   "title": "Analyst II for Right of Way Project Delivery",
-   "department": "ANALYST II",
-   "location": "Los Angeles County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 6031,
-    "max": 7547,
-    "interval": "month"
-   },
-   "posted": "2026-11-18",
-   "closes": "2026-12-04",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539274",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-11-19"
-  },
-  {
    "id": "sf:3743990016946036",
    "agency": "sf",
    "title": "Principal Intelligent Transportation Systems Engineer– Administration Division – SF Municipal Transportation Agency (9976)",
@@ -1491,26 +1702,6 @@
    ],
    "core": true,
    "region": "socal",
-   "firstSeen": "2026-11-17"
-  },
-  {
-   "id": "sf:3743990016916446",
-   "agency": "sf",
-   "title": "Legislative Affairs Manager - Dept. of Homelessness and Supportive Housing (TEX 0923 Manager II)",
-   "department": "Homelessness and Supportive Housing",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-17",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016916446",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "norcal",
    "firstSeen": "2026-11-17"
   },
   {
@@ -1654,30 +1845,6 @@
    "firstSeen": "2026-11-12"
   },
   {
-   "id": "caltrans:538534",
-   "agency": "caltrans4",
-   "title": "CEA B, Deputy District Director, Traffic Operations",
-   "department": "C. E. A.",
-   "location": "Alameda County",
-   "jobType": "Non-Tenured Fulltime, Hybrid",
-   "salary": {
-    "min": 12131,
-    "max": 18376,
-    "interval": "month"
-   },
-   "posted": "2026-11-10",
-   "closes": "2026-12-04",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538534",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-12"
-  },
-  {
    "id": "sf:3743990016732506",
    "agency": "sf",
    "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (Level 1)",
@@ -1782,54 +1949,6 @@
    "firstSeen": "2026-11-07"
   },
   {
-   "id": "caltrans:537883",
-   "agency": "caltrans4",
-   "title": "Community Planner",
-   "department": "ASSOCIATE TRANSPORTATION PLANNER",
-   "location": "Alameda County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 7328,
-    "max": 9178,
-    "interval": "month"
-   },
-   "posted": "2026-11-04",
-   "closes": "2026-12-04",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=537883",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "caltrans:538011",
-   "agency": "caltranshq",
-   "title": "Construction Storm Water Coordinator",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-04",
-   "closes": "2026-12-04",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538011",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
    "id": "samtrans:5536244",
    "agency": "samtrans",
    "title": "Associate Director, Engineering (Capital Projects)",
@@ -1898,30 +2017,6 @@
     "outreach"
    ],
    "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "santaclara:5512716",
-   "agency": "santaclara",
-   "title": "Senior Civil Engineer",
-   "department": "Public Works/Engineering",
-   "location": "1500 Warburton Ave., Santa Clara",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 179200.56,
-    "max": 228826.56,
-    "interval": "year"
-   },
-   "posted": "2026-10-13",
-   "closes": "2026-12-04",
-   "url": "https://www.governmentjobs.com/careers/cityofsantaclaraca/jobs/5512716-0",
-   "summary": "**Please note the application deadline has been extended.** The Positions: The City of Santa Clara is seeking to fill multiple Senior Civil Engineer positions to perform high-level civil engineering tasks to manage and support capital improvement projects. Current openings are in the Department of Public Works (DPW). Currently, DPW has one (1) open position in the Design Division, one (1) open pos",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-06"
   },
@@ -2580,9 +2675,9 @@
     "interval": "hour"
    },
    "posted": "2026-04-10",
-   "closes": "2026-12-04",
+   "closes": "2027-01-04",
    "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5278557-0",
-   "summary": "Applications are available online beginning Friday, April 10, 2026, through 11:59 PM Friday, December 4, 2026. APPLICATION CLOSING DATE HAS BEEN EXTENDED. VACANCY INFORMATION: The Senior Civil Engineer classification is used in the following five City of Long Beach departments: Airport, Community Development, Harbor, Public Works, and Utilities. Look at examples of how the position is used in vari",
+   "summary": "Applications are available online beginning Friday, April 10, 2026, through 11:59 PM Monday, January 4, 2027. APPLICATION CLOSING DATE HAS BEEN EXTENDED. VACANCY INFORMATION: The Senior Civil Engineer classification is used in the following five City of Long Beach departments: Airport, Community Development, Harbor, Public Works, and Utilities. Look at examples of how the position is used in vario",
    "internalOnly": false,
    "categories": [
     "engineering"
