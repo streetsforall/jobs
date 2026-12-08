@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:03:33.831Z",
+ "updated": "2026-12-08T03:47:08.526Z",
  "regions": [
   {
    "id": "socal",
@@ -397,7 +397,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 6,
+   "total": 8,
    "listed": 3
   },
   {
@@ -465,15 +465,15 @@
    "id": "lbtransit",
    "name": "Long Beach Transit",
    "ok": true,
-   "total": 2,
+   "total": 3,
    "listed": 0
   },
   {
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 183,
-   "listed": 16
+   "total": 181,
+   "listed": 10
   },
   {
    "id": "oakland",
@@ -667,11 +667,35 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 28,
-   "listed": 7
+   "total": 27,
+   "listed": 6
   }
  ],
  "jobs": [
+  {
+   "id": "caltrans:541425",
+   "agency": "caltranshq",
+   "title": "TRANSPORTATION ENGINEERING TECHNICIAN",
+   "department": "",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 4695,
+    "max": 7063,
+    "interval": "month"
+   },
+   "posted": "2026-12-07",
+   "closes": "2026-12-22",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541425",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-07"
+  },
   {
    "id": "santamonica:5561483",
    "agency": "santamonica",
@@ -885,126 +909,6 @@
     "pm"
    ],
    "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017236926",
-   "agency": "sf",
-   "title": "Senior Administrative Analyst (1823)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-03",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017236926",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017233774",
-   "agency": "sf",
-   "title": "PermitSF Permitting Transformation Lead (1054 Technology Analyst/Designer – Principal)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-03",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233774",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017234026",
-   "agency": "sf",
-   "title": "PermitSF Training & Change Management Lead (1054 Technology Analyst/Designer – Principal)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-03",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017234026",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017233896",
-   "agency": "sf",
-   "title": "PermitSF Permitting Transformation Senior Specialist (1053 Technology Analyst/Designer-Senior)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-03",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233896",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017233691",
-   "agency": "sf",
-   "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-03",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233691",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017233451",
-   "agency": "sf",
-   "title": "PermitSF Process Improvement Specialist (1823 Senior Administrative Analyst)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-03",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017233451",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
    "region": "norcal",
    "firstSeen": "2026-12-04"
   },
@@ -1303,30 +1207,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-25"
-  },
-  {
-   "id": "caltrans:540914",
-   "agency": "caltranshq",
-   "title": "Communications & Outreach Coordinator",
-   "department": "ANALYST II",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 6031,
-    "max": 7547,
-    "interval": "month"
-   },
-   "posted": "2026-11-24",
-   "closes": "2026-12-06",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540914",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-24"
   },
   {
    "id": "caltrans:541014",
@@ -1720,30 +1600,6 @@
    "posted": "2026-11-12",
    "closes": "2026-12-14",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538786",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-12"
-  },
-  {
-   "id": "caltrans:538673",
-   "agency": "caltranshq",
-   "title": "Statewide Maintenance Stormwater Coordinator",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-12",
-   "closes": "2026-12-06",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538673",
    "summary": "",
    "internalOnly": false,
    "categories": [
