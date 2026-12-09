@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:47:08.526Z",
+ "updated": "2026-12-09T00:58:21.704Z",
  "regions": [
   {
    "id": "socal",
@@ -635,8 +635,8 @@
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 5,
-   "listed": 2
+   "total": 6,
+   "listed": 3
   },
   {
    "id": "actransit",
@@ -660,18 +660,106 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 11,
-   "listed": 3
+   "total": 15,
+   "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 27,
+   "total": 29,
    "listed": 6
   }
  ],
  "jobs": [
+  {
+   "id": "sf:3743990017327596",
+   "agency": "sf",
+   "title": "Off-Street Parking Manager - Streets Division - SF Municipal Transportation Agency (9174)",
+   "department": "Municipal Transportation Agency",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-08",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017327596",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "mtc:249",
+   "agency": "mtc",
+   "title": "Planner/Analyst II",
+   "department": "",
+   "location": "San Francisco, CA, United States",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-12-08",
+   "closes": null,
+   "url": "https://iazcqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/249",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "caltrans:542110",
+   "agency": "caltrans4",
+   "title": "Transportation Party Chief",
+   "department": "TRANSPORTATION SURVEYOR PARTY CHIEF (CALTRANS)",
+   "location": "Alameda County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 10198,
+    "max": 12761,
+    "interval": "month"
+   },
+   "posted": "2026-12-08",
+   "closes": "2026-12-23",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542110",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "caltrans:542037",
+   "agency": "caltranshq",
+   "title": "Office Chief, Traffic Management",
+   "department": "SUPERVISING TRANSPORTATION ENGINEER, CALTRANS",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 13892,
+    "max": 15782,
+    "interval": "month"
+   },
+   "posted": "2026-12-08",
+   "closes": "2026-12-22",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542037",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-08"
+  },
   {
    "id": "caltrans:541425",
    "agency": "caltranshq",
@@ -1233,30 +1321,6 @@
    "firstSeen": "2026-11-24"
   },
   {
-   "id": "metro:5558768",
-   "agency": "metro",
-   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (TRANSIT)",
-   "department": "PROGRAM MANAGEMENT",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 148200,
-    "max": 222268.8,
-    "interval": "year"
-   },
-   "posted": "2026-11-23",
-   "closes": "2026-12-07",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5558768-0",
-   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. The Director leads Metro’s quality management program for major transit capital projects, overseeing quality during design, construction, testing, and start-up of rail lines, stations, tunnels, and systems. They will also directs a team of agency and consultant qual",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-23"
-  },
-  {
    "id": "caltrans:540820",
    "agency": "caltrans7",
    "title": "District 7 Stormwater NPDES Coordinator",
@@ -1375,75 +1439,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-19"
-  },
-  {
-   "id": "caltrans:539308",
-   "agency": "caltranshq",
-   "title": "Chief, Office of Project Delivery & Structures Contract Management",
-   "department": "SUPERVISING TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 13892,
-    "max": 15782,
-    "interval": "month"
-   },
-   "posted": "2026-11-19",
-   "closes": "2026-12-07",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539308",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering",
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-19"
-  },
-  {
-   "id": "sf:3743990016946036",
-   "agency": "sf",
-   "title": "Principal Intelligent Transportation Systems Engineer– Administration Division – SF Municipal Transportation Agency (9976)",
-   "department": "Municipal Transportation Agency",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-18",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016946036",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-18"
-  },
-  {
-   "id": "sanjose:5553200",
-   "agency": "sanjose",
-   "title": "Public Information Representative (Communication) Intern - Office of Retirement Services",
-   "department": "Retirement Services",
-   "location": "San Jose",
-   "jobType": "Part-Time",
-   "salary": {
-    "min": 16.33,
-    "max": 23.33,
-    "interval": "hour"
-   },
-   "posted": "2026-11-17",
-   "closes": "2026-12-07",
-   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5553200-0",
-   "summary": "The City of San José, the Capital of Silicon Valley, is the center of cultural, government, and economic activity for the region. City employees have embraced the values of Integrity, Innovation, Excellence, Collaboration, Respect, and Celebration. The Office of Retirement Services is seeking an individual whose professional values align with the City’s commitment to public service. The mission of",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-18"
   },
   {
    "id": "hayward:5550158",
