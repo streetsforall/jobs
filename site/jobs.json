@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:58:21.704Z",
+ "updated": "2026-12-10T05:15:12.391Z",
  "regions": [
   {
    "id": "socal",
@@ -397,7 +397,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 8,
+   "total": 10,
    "listed": 3
   },
   {
@@ -458,7 +458,7 @@
    "id": "inglewood",
    "name": "City of Inglewood",
    "ok": true,
-   "total": 6,
+   "total": 7,
    "listed": 0
   },
   {
@@ -472,8 +472,8 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 181,
-   "listed": 10
+   "total": 178,
+   "listed": 11
   },
   {
    "id": "oakland",
@@ -635,7 +635,7 @@
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 6,
+   "total": 7,
    "listed": 3
   },
   {
@@ -667,11 +667,99 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 29,
-   "listed": 6
+   "total": 32,
+   "listed": 8
   }
  ],
  "jobs": [
+  {
+   "id": "sf:3743990017357296",
+   "agency": "sf",
+   "title": "Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500)",
+   "department": "Citywide",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-10",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357296",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "sf:3743990017343806",
+   "agency": "sf",
+   "title": "Transit Power Line Worker Supervisor II - SF Municipal Transportation Agency - (7274) (TPV- 170089)",
+   "department": "Municipal Transportation Agency",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-09",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017343806",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "caltrans:542267",
+   "agency": "caltranshq",
+   "title": "Complete Streets Asset Management Branch Chief",
+   "department": "SENIOR LANDSCAPE ARCHITECT, CALTRANS",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-12-09",
+   "closes": "2026-12-19",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542267",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "caltrans:542271",
+   "agency": "caltranshq",
+   "title": "Innovation Engineer",
+   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-12-09",
+   "closes": "2026-12-19",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542271",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-09"
+  },
   {
    "id": "sf:3743990017327596",
    "agency": "sf",
@@ -1277,26 +1365,6 @@
    "firstSeen": "2026-11-25"
   },
   {
-   "id": "sf:3743990017080086",
-   "agency": "sf",
-   "title": "Junior Engineer (Transportation) [5201] - Citywide (Eligible List ID # C00500)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-11-25",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017080086",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-25"
-  },
-  {
    "id": "caltrans:541014",
    "agency": "caltranshq",
    "title": "Project Delivery Professional Development Manager",
@@ -1593,7 +1661,7 @@
     "interval": "month"
    },
    "posted": "2026-11-12",
-   "closes": "2026-12-14",
+   "closes": "2026-12-21",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538786",
    "summary": "",
    "internalOnly": false,
