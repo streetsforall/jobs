@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:15:12.391Z",
+ "updated": "2026-12-11T07:17:03.064Z",
  "regions": [
   {
    "id": "socal",
@@ -366,93 +366,107 @@
   {
    "id": "lacity",
    "name": "City of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 47,
+   "listed": 2
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 422,
+   "listed": 10
   },
   {
    "id": "metro",
    "name": "LA Metro",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 21,
+   "listed": 4
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 10,
+   "total": 11,
    "listed": 3
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 27,
+   "listed": 3
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 24,
+   "listed": 5
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 1
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 6,
+   "listed": 2
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 11,
+   "listed": 0
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 0
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 30,
+   "listed": 5
   },
   {
    "id": "inglewood",
@@ -472,164 +486,190 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 178,
-   "listed": 11
+   "total": 182,
+   "listed": 12
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 34,
+   "listed": 5
   },
   {
    "id": "sanjose",
    "name": "City of San José",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 43,
+   "listed": 1
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 41,
+   "listed": 1
   },
   {
    "id": "emeryville",
    "name": "City of Emeryville",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 9,
+   "listed": 0
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 3
   },
   {
    "id": "fremont",
    "name": "City of Fremont",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 4
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 13,
+   "listed": 4
   },
   {
    "id": "alameda",
    "name": "City of Alameda",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 17,
+   "listed": 0
   },
   {
    "id": "richmond",
    "name": "City of Richmond",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 0
   },
   {
    "id": "concord",
    "name": "City of Concord",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 20,
+   "listed": 1
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "paloalto",
    "name": "City of Palo Alto",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 9,
+   "listed": 0
   },
   {
    "id": "mountainview",
    "name": "City of Mountain View",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 0
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 2,
+   "listed": 0
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 0
   },
   {
    "id": "petaluma",
    "name": "City of Petaluma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 42,
+   "listed": 1
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 84,
+   "listed": 1
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 64,
+   "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 32,
+   "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 30,
+   "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 59,
+   "listed": 2
   },
   {
    "id": "napa",
    "name": "County of Napa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 0
   },
   {
    "id": "bart",
    "name": "BART",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 20,
+   "listed": 0
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 1
   },
   {
    "id": "mtc",
@@ -641,37 +681,252 @@
   {
    "id": "actransit",
    "name": "AC Transit",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 2
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 14,
+   "listed": 4
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 11,
+   "listed": 2
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 15,
+   "total": 16,
    "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 32,
+   "total": 29,
    "listed": 8
   }
  ],
  "jobs": [
+  {
+   "id": "metro:5576450",
+   "agency": "metro",
+   "title": "PROJECT MANAGER (COMPUTER AIDED DISPATCH)",
+   "department": "DEPARTMENT OF PUBLIC SAFETY",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 109470.4,
+    "max": 164195.2,
+    "interval": "year"
+   },
+   "posted": "2026-12-10",
+   "closes": "2026-12-29",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5576450-0",
+   "summary": "To develop, manage, and administer all aspects of a project and ensure that projects are delivered on schedule and within budget. Manage principles, operational practices, and workflow dynamics of modern public safety dispatching and emergency communications centers. Recruitment Timelines: Interviews are projected to be scheduled for the week of January 11, 2027. These dates are subject to change.",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "pasadena:5574252",
+   "agency": "pasadena",
+   "title": "Program Coordinator II (Public Health – Community Engagement Programs – Limited Term)",
+   "department": "Public Health",
+   "location": "City of Pasadena",
+   "jobType": "Limited Term",
+   "salary": {
+    "min": 97269,
+    "max": 121586,
+    "interval": "year"
+   },
+   "posted": "2026-12-10",
+   "closes": "2026-12-24",
+   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574252-0",
+   "summary": "The Pasadena Public Health Department seeks a Program Coordinator II to lead the Community Engagement Program and establish consistent, data-driven approaches to stakeholder engagement across the City. This position will play a critical role in strengthening partnerships with community members, organizations, and City departments while enhancing public participation, improving communication, and p",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "pasadena:5574596",
+   "agency": "pasadena",
+   "title": "Assistant Engineer (Capital Improvement Program)",
+   "department": "Public Works",
+   "location": "Pasadena City Hall",
+   "jobType": "Full -Time",
+   "salary": {
+    "min": 100044,
+    "max": 125055,
+    "interval": "year"
+   },
+   "posted": "2026-12-10",
+   "closes": "2026-12-24",
+   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574596-0",
+   "summary": "The City of Pasadena Public Works Department is currently seeking an Assistant Engineer. Under general supervision, this position performs a variety of professional engineering work in the field and office; coordinates, assists, assigns, and oversees the work of professional and technical staff in engineering activities; manages capital projects; and performs related work as assigned. Assistant En",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "sf:3743990017373234",
+   "agency": "sf",
+   "title": "Public Relations Assistant (1310) – Citywide – (#T00149)",
+   "department": "Citywide",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-10",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017373234",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "lacounty:5567658",
+   "agency": "lacounty",
+   "title": "HEAD CONSTRUCTION INSPECTOR / Emergency Appointment Fire",
+   "department": "PUBLIC WORKS",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 8774.64,
+    "max": 11200.64,
+    "interval": "month"
+   },
+   "posted": "2026-12-09",
+   "closes": "2026-12-17",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5567658-0",
+   "summary": "TYPE OF RECRUITMENT: OPEN COMPETITIVE - EMERGENCY We will be accepting online applications from Thursday, December 10, 2026, at 8:00 a.m. (PT) until Thursday, December 17, 2026, 5:00 p.m. (PT). All applications must be received before 5:00 p.m. (PT) on Thursday, December 17, 2026, to be accepted. EXAM NUMBER: C4199C-FR The LA County Board of Supervisors has unanimously ratified a Proclamation of L",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "lacounty:5501401",
+   "agency": "lacounty",
+   "title": "TRANSPORTATION PLANNER",
+   "department": "PUBLIC WORKS",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 7239.1,
+    "max": 9241,
+    "interval": "month"
+   },
+   "posted": "2026-12-09",
+   "closes": "2026-12-23",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5501401-0",
+   "summary": "EXAM NUMBER C4446A FILING PERIOD We will be accepting online applications from Thursday, December 10, 2026, at 8:00 a.m. (PT) until, Wednesday, December 23, 2026, 5:00 p.m. (PT). All applications must be received before 5:00 p.m. (PT) on Wednesday December 23, 2026, to be accepted. TYPE OF RECRUITMENT We welcome applications from anyone. Why Work For Us? With almost 10 million residents, Los Angel",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "sanjose:5573740",
+   "agency": "sanjose",
+   "title": "Analyst I/II (Legislative Analyst) - Office of the City Clerk",
+   "department": "City Clerk",
+   "location": "San Jose",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 104504.4,
+    "max": 127021.44,
+    "interval": "year"
+   },
+   "posted": "2026-12-09",
+   "closes": "2026-12-23",
+   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5573740-0",
+   "summary": "The City of San José, the Capital of Silicon Valley, is one of the nation's best managed cities and one of the top ten cities in which to live, work, and do business. Moreover, San José is the center of cultural government and economic activity for the region. The employees of the City of San José have embraced the following values: Integrity, Innovation, Excellence, Collaboration, Respect and Cel",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "lacounty:5550587",
+   "agency": "lacounty",
+   "title": "GEOGRAPHIC INFORMATION SYSTEMS TECHNICIAN II",
+   "department": "PUBLIC WORKS",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 6891.28,
+    "max": 8796.46,
+    "interval": "month"
+   },
+   "posted": "2026-12-07",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5550587-0",
+   "summary": "EXAM NUMBER C4411C FILING PERIOD We will be accepting online applications from Tuesday, December 8, 2026, at 8:00 a.m. (PT) – Continuous. We will keep accepting applications until the position is filled. The application window may close unexpectedly once we have enough qualified candidates. TYPE OF RECRUITMENT We welcome applications from anyone. Why work for us? With almost than 10 million reside",
+   "internalOnly": false,
+   "categories": [
+    "gis"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "berkeley:5566661",
+   "agency": "berkeley",
+   "title": "Community Development Project Coordinator (Temporary)",
+   "department": "City-Wide",
+   "location": "Berkeley",
+   "jobType": "Temporary",
+   "salary": {
+    "min": 57.5367,
+    "max": 69.5663,
+    "interval": "hour"
+   },
+   "posted": "2026-12-07",
+   "closes": "2026-12-21",
+   "url": "https://www.governmentjobs.com/careers/berkeley/jobs/5566661-0",
+   "summary": "The City of Berkeley is seeking a temporary Community Development Project Coordinator (CDPC)! In this role, you will act as a project leader in the City's community development program activities. This class is responsible for coordinating various phases of projects, including initial planning, project approval, and implementing activities related to economic development, grant funding requests, c",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-10"
+  },
   {
    "id": "sf:3743990017357296",
    "agency": "sf",
@@ -1177,30 +1432,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "id": "metro:5562195",
-   "agency": "metro",
-   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (HIGHWAYS AND TRANSIT)",
-   "department": "PROGRAM MANAGEMENT",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 148200,
-    "max": 222268.8,
-    "interval": "year"
-   },
-   "posted": "2026-11-25",
-   "closes": "2026-12-09",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5562195-0",
-   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. Recruitment Timelines: Interviews are projected to be scheduled for the week of December 14, 2026. These dates are subject to change. We encourage you to monitor your governmentjobs.com profile and emails for the latest updates.",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-27"
-  },
-  {
    "id": "longbeach:5551691",
    "agency": "longbeach",
    "title": "CIVIL ENGINEERING ASSISTANT - NON-CAREER",
@@ -1387,6 +1618,30 @@
    "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "metro:5558768",
+   "agency": "metro",
+   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (TRANSIT)",
+   "department": "PROGRAM MANAGEMENT",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 148200,
+    "max": 222268.8,
+    "interval": "year"
+   },
+   "posted": "2026-11-23",
+   "closes": "2026-12-14",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5558768-0",
+   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. The Director leads Metro’s quality management program for major transit capital projects, overseeing quality during design, construction, testing, and start-up of rail lines, stations, tunnels, and systems. They will also directs a team of agency and consultant qual",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-11-23"
   },
   {
    "id": "caltrans:540820",
@@ -1825,6 +2080,30 @@
    "firstSeen": "2026-11-07"
   },
   {
+   "id": "berkeley:5533717",
+   "agency": "berkeley",
+   "title": "Supervising Civil Engineer",
+   "department": "City-Wide",
+   "location": "Berkeley",
+   "jobType": "Career",
+   "salary": {
+    "min": 78.1655,
+    "max": 94.3818,
+    "interval": "hour"
+   },
+   "posted": "2026-12-07",
+   "closes": "2026-12-14",
+   "url": "https://www.governmentjobs.com/careers/berkeley/jobs/5533717-0",
+   "summary": "The City of Berkeley invites you to apply for the position of Supervising Civil Engineer! The current vacancy will be assigned to the City’s Public Works Department, Facilities Engineering Program or Parks, Recreation & Waterfront Department, Capital Projects Division, supporting the planning, design, bidding, and construction of the rehabilitation, renovation, or replacement of City-owned buildin",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-11-06"
+  },
+  {
    "id": "samtrans:5536244",
    "agency": "samtrans",
    "title": "Associate Director, Engineering (Capital Projects)",
@@ -2150,30 +2429,6 @@
     "engineering"
    ],
    "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "samtrans:5368449",
-   "agency": "samtrans",
-   "title": "Project Manager II",
-   "department": "Rail",
-   "location": "Millbrae, CA",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 143142,
-    "max": 200398,
-    "interval": "year"
-   },
-   "posted": "2026-06-05",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5368449-0",
-   "summary": "The Project Manager reports to the Director, Capital Program Delivery, and is responsible for developing, managing, and administering assigned Mid-range to small rail projects from design through construction phase for the Peninsula Corridor Joint Powers Board (Caltrain)",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-06"
   },
