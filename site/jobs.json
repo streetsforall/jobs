@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:17:03.064Z",
+ "updated": "2026-12-12T07:13:26.143Z",
  "regions": [
   {
    "id": "socal",
@@ -367,21 +367,21 @@
    "id": "lacity",
    "name": "City of Los Angeles",
    "ok": true,
-   "total": 47,
+   "total": 46,
    "listed": 2
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 422,
+   "total": 419,
    "listed": 10
   },
   {
    "id": "metro",
    "name": "LA Metro",
    "ok": true,
-   "total": 21,
+   "total": 20,
    "listed": 4
   },
   {
@@ -389,7 +389,7 @@
    "name": "Metrolink (SCRRA)",
    "ok": true,
    "total": 4,
-   "listed": 0
+   "listed": 1
   },
   {
    "id": "scag",
@@ -402,21 +402,21 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 11,
-   "listed": 3
+   "total": 14,
+   "listed": 4
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 27,
+   "total": 26,
    "listed": 3
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
    "ok": true,
-   "total": 24,
+   "total": 22,
    "listed": 5
   },
   {
@@ -437,14 +437,14 @@
    "id": "burbank",
    "name": "City of Burbank",
    "ok": true,
-   "total": 11,
+   "total": 12,
    "listed": 0
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
    "ok": true,
-   "total": 8,
+   "total": 7,
    "listed": 0
   },
   {
@@ -458,7 +458,7 @@
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
    "ok": true,
-   "total": 4,
+   "total": 5,
    "listed": 0
   },
   {
@@ -479,35 +479,35 @@
    "id": "lbtransit",
    "name": "Long Beach Transit",
    "ok": true,
-   "total": 3,
+   "total": 1,
    "listed": 0
   },
   {
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 182,
-   "listed": 12
+   "total": 187,
+   "listed": 13
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
    "ok": true,
    "total": 34,
-   "listed": 5
+   "listed": 4
   },
   {
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 43,
+   "total": 45,
    "listed": 1
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
    "ok": true,
-   "total": 41,
+   "total": 40,
    "listed": 1
   },
   {
@@ -563,7 +563,7 @@
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
    "ok": true,
-   "total": 3,
+   "total": 2,
    "listed": 0
   },
   {
@@ -591,7 +591,7 @@
    "id": "vallejo",
    "name": "City of Vallejo",
    "ok": true,
-   "total": 2,
+   "total": 3,
    "listed": 0
   },
   {
@@ -619,21 +619,21 @@
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 84,
-   "listed": 1
+   "total": 81,
+   "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 64,
+   "total": 65,
    "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 32,
+   "total": 34,
    "listed": 1
   },
   {
@@ -647,15 +647,15 @@
    "id": "solano",
    "name": "County of Solano",
    "ok": true,
-   "total": 59,
+   "total": 58,
    "listed": 2
   },
   {
    "id": "napa",
    "name": "County of Napa",
    "ok": true,
-   "total": 15,
-   "listed": 0
+   "total": 17,
+   "listed": 1
   },
   {
    "id": "bart",
@@ -675,46 +675,188 @@
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 7,
+   "total": 8,
    "listed": 3
   },
   {
    "id": "actransit",
    "name": "AC Transit",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "listed": 2
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
    "ok": true,
-   "total": 14,
-   "listed": 4
+   "total": 17,
+   "listed": 5
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
    "ok": true,
-   "total": 11,
+   "total": 10,
    "listed": 2
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 16,
+   "total": 15,
    "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 29,
-   "listed": 8
+   "total": 27,
+   "listed": 9
   }
  ],
  "jobs": [
+  {
+   "id": "sf:3743990017412521",
+   "agency": "sf",
+   "title": "Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Management, Project Management, and Land Surveying – Public Works (5380) (5381) (5382)",
+   "department": "Public Works",
+   "location": "San Francisco, CA",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-12-12",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017412521",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering",
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "metrolink:5577852",
+   "agency": "metrolink",
+   "title": "Senior Railroad Civil Engineer, Project Manager",
+   "department": "SCORE",
+   "location": "Dispatching and Operations Center (DOC) 2704 North Garey Avenue, Pomona, California 91767",
+   "jobType": "At Will Full Time",
+   "salary": {
+    "min": 105877,
+    "max": 164109,
+    "interval": "year"
+   },
+   "posted": "2026-12-11",
+   "closes": "2027-01-08",
+   "url": "https://www.governmentjobs.com/careers/scrra/jobs/5577852-0",
+   "summary": "Job Title: Senior Railroad Civil Engineer Working Title: Senior Railroad Civil Engineer, Project Manager PURPOSE OF POSITION The Senior Railroad Civil Engineer (Limited Term), will perform project management and engineering duties to deliver the design and construction of railroad projects. This position involves leading efforts to procure consultants and/or contractors, as well as leading and man",
+   "internalOnly": false,
+   "categories": [
+    "engineering",
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "caltrans:542669",
+   "agency": "caltrans7",
+   "title": "Supervisor, Field Office",
+   "department": "SENIOR TRANSPORTATION SURVEYOR (CALTRANS)",
+   "location": "Los Angeles County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-12-11",
+   "closes": "2026-12-22",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542669",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "napa:5577829",
+   "agency": "napa",
+   "title": "Planner III - PBES",
+   "department": "Planning, Building & Environmental Services",
+   "location": "County Administration - 1195 Third Street, Napa",
+   "jobType": "Full Time",
+   "salary": {
+    "min": 59.03,
+    "max": 70.76,
+    "interval": "hour"
+   },
+   "posted": "2026-12-11",
+   "closes": "2027-01-19",
+   "url": "https://www.governmentjobs.com/careers/napacounty/jobs/5577829-0",
+   "summary": "The Napa Valley, internationally known for its fine wines, exciting restaurants, and world-class resorts, is home to 140,000 residents who share a strong sense of community and a legacy of preserving and protecting our rich agricultural heritage. Located in the heart of California's preeminent wine region, the Napa Valley is also part of the dynamic San Francisco Bay Metropolitan Area. With its su",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "samtrans:5578603",
+   "agency": "samtrans",
+   "title": "Assistant Transportation Planner",
+   "department": "Planning",
+   "location": "Millbrae, CA",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 87877,
+    "max": 123027,
+    "interval": "year"
+   },
+   "posted": "2026-12-11",
+   "closes": "2027-01-10",
+   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5578603-0",
+   "summary": "The Assistant Transportation Planner (Service Planning & Scheduling) is an entry level position that reports directly to the Senior Transportation Planner and supports the planning, design, and evaluation of bus and microtransit service for the San Mateo County Transit District (SamTrans). This is the entry level in the Planning Analyst series. Positions at this level perform professional transpor",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "caltrans:542708",
+   "agency": "caltranshq",
+   "title": "ASSOCIATE TRANSPORTATION PLANNER",
+   "department": "",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 7328,
+    "max": 9178,
+    "interval": "month"
+   },
+   "posted": "2026-12-11",
+   "closes": "2026-12-21",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542708",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-11"
+  },
   {
    "id": "metro:5576450",
    "agency": "metro",
@@ -1200,6 +1342,30 @@
    "firstSeen": "2026-12-05"
   },
   {
+   "id": "actransit:5434702",
+   "agency": "actransit",
+   "title": "Project Manager II (Capital Projects)",
+   "department": "Planning & Engineering",
+   "location": "General Office, Downtown Oakland",
+   "jobType": "Regular Full Time",
+   "salary": {
+    "min": 144503,
+    "max": 172570,
+    "interval": "year"
+   },
+   "posted": "2026-12-03",
+   "closes": "2027-01-04",
+   "url": "https://www.governmentjobs.com/careers/actransit/jobs/5434702-0",
+   "summary": "AC Transit is seeking a qualified Project Manager II (Capital Projects) to work in the Planning and Engineering department. Under general direction, this position, serves as project manager for complex projects and activities. This is the advanced level within the Project Manager series. There are four (4) levels within the Project Manager series, which are distinguished from one another by the te",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-05"
+  },
+  {
    "id": "actransit:5500936",
    "agency": "actransit",
    "title": "Transportation Planner",
@@ -1218,30 +1384,6 @@
    "internalOnly": false,
    "categories": [
     "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-05"
-  },
-  {
-   "id": "actransit:5434702",
-   "agency": "actransit",
-   "title": "Project Manager II (Capital Projects)",
-   "department": "Planning & Engineering",
-   "location": "General Office, Downtown Oakland",
-   "jobType": "Regular Full Time",
-   "salary": {
-    "min": 144503,
-    "max": 172570,
-    "interval": "year"
-   },
-   "posted": "2026-12-03",
-   "closes": "2026-12-17",
-   "url": "https://www.governmentjobs.com/careers/actransit/jobs/5434702-0",
-   "summary": "AC Transit is seeking a qualified Project Manager II (Capital Projects) to work in the Planning and Engineering department. Under general direction, this position, serves as project manager for complex projects and activities. This is the advanced level within the Project Manager series. There are four (4) levels within the Project Manager series, which are distinguished from one another by the te",
-   "internalOnly": false,
-   "categories": [
-    "pm"
    ],
    "core": true,
    "region": "norcal",
@@ -1290,30 +1432,6 @@
    "internalOnly": false,
    "categories": [
     "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-05"
-  },
-  {
-   "id": "sanmateocounty:5566766",
-   "agency": "sanmateocounty",
-   "title": "Communication Specialist (Limited Term)",
-   "department": "Department of Emergency Management",
-   "location": "County of San Mateo",
-   "jobType": "Limited Term",
-   "salary": {
-    "min": 58.9,
-    "max": 73.63,
-    "interval": "hour"
-   },
-   "posted": "2026-12-02",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/sanmateo/jobs/5566766-0",
-   "summary": "San Mateo County Emergency Management (SMC EM) invites qualified candidates to join a team that serves 775,000 residents across 20 cities and 18 unincorporated areas. On September 21, 2026, Governor Newsom proclaimed a statewide state of emergency to prepare California for a potentially historic El Niño season, and San Mateo County has since proclaimed a local emergency. In response, SMC EM is add",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
    ],
    "core": false,
    "region": "norcal",
@@ -1444,39 +1562,15 @@
     "interval": "hour"
    },
    "posted": "2026-11-25",
-   "closes": "2026-12-13",
+   "closes": "2027-01-10",
    "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5551691-0",
-   "summary": "The Long Beach Utilities Department is currently seeking candidates to fill two Civil Engineering Assistant – Non Career vacancies in the Water Treatment Division. Long Beach Utilities serves nearly 500,000 people in 50 square miles, providing high quality, safe drinking water and wastewater management for Long Beach, as well as natural gas services for Long Beach and Signal Hill. With the foundat",
+   "summary": "*EXTENDED TO 1/10/2027* The Long Beach Utilities Department is currently seeking candidates to fill two Civil Engineering Assistant – Non Career vacancies in the Water Treatment Division. Long Beach Utilities serves nearly 500,000 people in 50 square miles, providing high quality, safe drinking water and wastewater management for Long Beach, as well as natural gas services for Long Beach and Signa",
    "internalOnly": false,
    "categories": [
     "engineering"
    ],
    "core": false,
    "region": "socal",
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "oakland:5448588",
-   "agency": "oakland",
-   "title": "Construction Inspector Supervisor",
-   "department": "Department of Transportation",
-   "location": "Oakland",
-   "jobType": "Full Time Civil Service",
-   "salary": {
-    "min": 9381.25,
-    "max": 11517.5,
-    "interval": "month"
-   },
-   "posted": "2026-11-25",
-   "closes": "2026-12-10",
-   "url": "https://www.governmentjobs.com/careers/oaklandca/jobs/5448588-0",
-   "summary": "The City of Oakland is an equal opportunity employer that values workforce diversity, inclusion, and equity. Oakland has a long history of activism around issues of justice and equity. Both oppression and this resistance to oppression have shaped the city’s historical roots and the lives of its residents to this day. As public servants in one of the most diverse cities in the nation, we strive to ",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
    "firstSeen": "2026-11-27"
   },
   {
