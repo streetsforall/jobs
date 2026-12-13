@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:13:26.143Z",
+ "updated": "2026-12-13T05:43:28.341Z",
  "regions": [
   {
    "id": "socal",
@@ -388,15 +388,15 @@
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
    "ok": true,
-   "total": 4,
+   "total": 3,
    "listed": 1
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
    "ok": true,
-   "total": 0,
-   "listed": 0
+   "total": 20,
+   "listed": 4
   },
   {
    "id": "caltrans7",
@@ -409,7 +409,7 @@
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 26,
+   "total": 24,
    "listed": 3
   },
   {
@@ -430,8 +430,8 @@
    "id": "glendale",
    "name": "City of Glendale",
    "ok": true,
-   "total": 6,
-   "listed": 2
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "burbank",
@@ -486,8 +486,8 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 187,
-   "listed": 13
+   "total": 181,
+   "listed": 12
   },
   {
    "id": "oakland",
@@ -500,7 +500,7 @@
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 45,
+   "total": 44,
    "listed": 1
   },
   {
@@ -535,7 +535,7 @@
    "id": "hayward",
    "name": "City of Hayward",
    "ok": true,
-   "total": 13,
+   "total": 12,
    "listed": 4
   },
   {
@@ -556,8 +556,8 @@
    "id": "concord",
    "name": "City of Concord",
    "ok": true,
-   "total": 20,
-   "listed": 1
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "walnutcreek",
@@ -612,14 +612,14 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 42,
+   "total": 38,
    "listed": 1
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 81,
+   "total": 80,
    "listed": 0
   },
   {
@@ -633,7 +633,7 @@
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 34,
+   "total": 33,
    "listed": 1
   },
   {
@@ -661,15 +661,15 @@
    "id": "bart",
    "name": "BART",
    "ok": true,
-   "total": 20,
+   "total": 19,
    "listed": 0
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
    "ok": true,
-   "total": 7,
-   "listed": 1
+   "total": 6,
+   "listed": 0
   },
   {
    "id": "mtc",
@@ -682,8 +682,8 @@
    "id": "actransit",
    "name": "AC Transit",
    "ok": true,
-   "total": 9,
-   "listed": 2
+   "total": 7,
+   "listed": 1
   },
   {
    "id": "samtrans",
@@ -710,11 +710,107 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 27,
+   "total": 26,
    "listed": 9
   }
  ],
  "jobs": [
+  {
+   "id": "scag:5576450",
+   "agency": "scag",
+   "title": "PROJECT MANAGER (COMPUTER AIDED DISPATCH)",
+   "department": "DEPARTMENT OF PUBLIC SAFETY",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 109470.4,
+    "max": 164195.2,
+    "interval": "year"
+   },
+   "posted": "2026-12-10",
+   "closes": "2026-12-29",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5576450-0",
+   "summary": "To develop, manage, and administer all aspects of a project and ensure that projects are delivered on schedule and within budget. Manage principles, operational practices, and workflow dynamics of modern public safety dispatching and emergency communications centers. Recruitment Timelines: Interviews are projected to be scheduled for the week of January 11, 2027. These dates are subject to change.",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "scag:5568429",
+   "agency": "scag",
+   "title": "DEPUTY EXECUTIVE OFFICER, PROJECT MANAGEMENT (ZEB CHARGING INFRASTRUCTURE)",
+   "department": "PROGRAM MANAGEMENT",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 164382.4,
+    "max": 247769.6,
+    "interval": "year"
+   },
+   "posted": "2026-12-03",
+   "closes": "2026-12-17",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5568429-0",
+   "summary": "Plans, directs, and manages diverse teams and major projects within Metro, including large capital projects or management of other types of large projects or programs. Position Overview: The Deputy Executive Officer, Project Management will lead a Program Management team responsible for upgrading Metro Facilities to support the battery electric bus fleet on behalf of Metro Operations and will be i",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "scag:5558768",
+   "agency": "scag",
+   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (TRANSIT)",
+   "department": "PROGRAM MANAGEMENT",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 148200,
+    "max": 222268.8,
+    "interval": "year"
+   },
+   "posted": "2026-11-23",
+   "closes": "2026-12-14",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5558768-0",
+   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. The Director leads Metro’s quality management program for major transit capital projects, overseeing quality during design, construction, testing, and start-up of rail lines, stations, tunnels, and systems. They will also directs a team of agency and consultant qual",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "scag:5555531",
+   "agency": "scag",
+   "title": "SENIOR MANAGER, TRANSPORTATION OPERATIONS",
+   "department": "OPERATIONS",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 120556.8,
+    "max": 180835.2,
+    "interval": "year"
+   },
+   "posted": "2026-11-19",
+   "closes": "2026-12-18",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5555531-0",
+   "summary": "Assists with the overall management of activities of an operating bus transportation division to ensure that all performance and safety measures are met; maintains adherence to Metro rules, policies, and procedures in support of the agency's goals and objectives, efficiency of operation, cost effectiveness, and positive management-labor relations. Recruitment Timelines: Exams are projected to be s",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-12"
+  },
   {
    "id": "sf:3743990017412521",
    "agency": "sf",
@@ -1366,30 +1462,6 @@
    "firstSeen": "2026-12-05"
   },
   {
-   "id": "actransit:5500936",
-   "agency": "actransit",
-   "title": "Transportation Planner",
-   "department": "Planning & Engineering",
-   "location": "General Office, Downtown Oakland",
-   "jobType": "Regular Full Time",
-   "salary": {
-    "min": 109110,
-    "max": 130288,
-    "interval": "year"
-   },
-   "posted": "2026-12-03",
-   "closes": "2026-12-11",
-   "url": "https://www.governmentjobs.com/careers/actransit/jobs/5500936-0",
-   "summary": "AC Transit is actively recruiting for a Transportation Planner in the Service Development Department. Under direction, this position, participates in a variety of projects, studies, and analyses in support of the District’s transportation planning programs and activities. This is the experienced level within the Transportation Planner series. There are four (4) levels within the Transportation Pla",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-05"
-  },
-  {
    "id": "lacounty:5156864",
    "agency": "lacounty",
    "title": "CAPITAL PROJECTS MANAGER, PUBLIC WORKS",
@@ -1460,26 +1532,6 @@
    "core": false,
    "region": "norcal",
    "firstSeen": "2026-12-04"
-  },
-  {
-   "id": "sf:3743990017203116",
-   "agency": "sf",
-   "title": "Assistant Construction Inspector-Public Works (6317) ",
-   "department": "Public Works",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-02",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017203116",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-03"
   },
   {
    "id": "caltrans:540737",
@@ -1595,54 +1647,6 @@
    ],
    "core": true,
    "region": "norcal",
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "glendale:5553533",
-   "agency": "glendale",
-   "title": "Civil Engineering Associate",
-   "department": "Public Works Department",
-   "location": "613 E. Broadway, Room 100, Glendale",
-   "jobType": "Salaried - Full-time",
-   "salary": {
-    "min": 8695.66,
-    "max": 11364.91,
-    "interval": "month"
-   },
-   "posted": "2026-11-23",
-   "closes": "2026-12-11",
-   "url": "https://www.governmentjobs.com/careers/glendaleca/jobs/5553533-0",
-   "summary": "OPEN & PROMOTIONAL EXAMINATION- SIX MONTHS PROBATIONARY PERIOD This current recruitment is for the Public Works Engineering Division. The eligible list resulting from this recruitment may be utilized by other Departments within the City. Under direction, this supervisory position performs moderately difficult professional engineering work in connection with a wide variety of civil engineering proj",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "glendale:5553530",
-   "agency": "glendale",
-   "title": "Civil Engineering Assistant",
-   "department": "Public Works Department",
-   "location": "613 E. Broadway, Room 100, Glendale",
-   "jobType": "Salaried - Full-time",
-   "salary": {
-    "min": 7528.11,
-    "max": 9839.63,
-    "interval": "month"
-   },
-   "posted": "2026-11-23",
-   "closes": "2026-12-11",
-   "url": "https://www.governmentjobs.com/careers/glendaleca/jobs/5553530-0",
-   "summary": "OPEN & PROMOTIONAL EXAMINATION- SIX MONTHS PROBATIONARY PERIOD This current recruitment is for the Public Works Engineering Division. The eligible list resulting from this recruitment may be utilized by other Departments within the City. Under supervision, performs beginning level of professional civil engineering work. Essential functions of the job include, but are not limited to, the following:",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
    "firstSeen": "2026-11-27"
   },
   {
@@ -2090,30 +2094,6 @@
    "firstSeen": "2026-11-09"
   },
   {
-   "id": "vta:5521222",
-   "agency": "vta",
-   "title": "Transit Service Planning Manager",
-   "department": "Planning",
-   "location": "San Jose, CA 95134-1927",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 6595.64,
-    "max": 8017.11,
-    "interval": "biweekly"
-   },
-   "posted": "2026-11-09",
-   "closes": "2026-12-11",
-   "url": "https://www.governmentjobs.com/careers/vtasantaclara/jobs/5521222-0",
-   "summary": "VTA's Planning Division is seeking qualified candidates for the position of Transit Service Planning Manager! Help shape how more than four million residents and visitors move through Silicon Valley by leading transit service planning for one of the Bay Area’s largest multimodal transit networks. Planning Division VTA’s Planning Division includes approximately 80 staff across four functional areas",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-09"
-  },
-  {
    "id": "sf:3743990016714676",
    "agency": "sf",
    "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Planning Intern (Level 1)",
@@ -2360,31 +2340,6 @@
    "internalOnly": false,
    "categories": [
     "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "concord:5446532",
-   "agency": "concord",
-   "title": "Senior Civil Engineer (Construction Manager)",
-   "department": "Community Development",
-   "location": "City of Concord",
-   "jobType": "Full Time",
-   "salary": {
-    "min": 67.32,
-    "max": 92.57,
-    "interval": "hour"
-   },
-   "posted": "2026-08-21",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/concord/jobs/5446532-0",
-   "summary": "***OPEN & PROMOTIONAL JOB OPPORTUNITY*** Senior Civil Engineer (Construction Manager) The City of Concord is seeking to fill one Senior Civil Engineer (Construction Manager) in the Engineering Division of the Community Development Department. The Construction Manager should be a registered Professional Engineer (PE) with extensive technical knowledge and experience with the construction associated",
-   "internalOnly": false,
-   "categories": [
-    "engineering",
-    "pm"
    ],
    "core": false,
    "region": "norcal",
