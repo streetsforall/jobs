@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:43:28.341Z",
+ "updated": "2026-12-14T05:17:58.561Z",
  "regions": [
   {
    "id": "socal",
@@ -395,8 +395,8 @@
    "id": "scag",
    "name": "Southern California Association of Governments",
    "ok": true,
-   "total": 20,
-   "listed": 4
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "caltrans7",
@@ -542,7 +542,7 @@
    "id": "alameda",
    "name": "City of Alameda",
    "ok": true,
-   "total": 17,
+   "total": 16,
    "listed": 0
   },
   {
@@ -556,8 +556,8 @@
    "id": "concord",
    "name": "City of Concord",
    "ok": true,
-   "total": 4,
-   "listed": 0
+   "total": 20,
+   "listed": 1
   },
   {
    "id": "walnutcreek",
@@ -626,7 +626,7 @@
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 65,
+   "total": 66,
    "listed": 0
   },
   {
@@ -710,107 +710,11 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 26,
+   "total": 23,
    "listed": 9
   }
  ],
  "jobs": [
-  {
-   "id": "scag:5576450",
-   "agency": "scag",
-   "title": "PROJECT MANAGER (COMPUTER AIDED DISPATCH)",
-   "department": "DEPARTMENT OF PUBLIC SAFETY",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 109470.4,
-    "max": 164195.2,
-    "interval": "year"
-   },
-   "posted": "2026-12-10",
-   "closes": "2026-12-29",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5576450-0",
-   "summary": "To develop, manage, and administer all aspects of a project and ensure that projects are delivered on schedule and within budget. Manage principles, operational practices, and workflow dynamics of modern public safety dispatching and emergency communications centers. Recruitment Timelines: Interviews are projected to be scheduled for the week of January 11, 2027. These dates are subject to change.",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "scag:5568429",
-   "agency": "scag",
-   "title": "DEPUTY EXECUTIVE OFFICER, PROJECT MANAGEMENT (ZEB CHARGING INFRASTRUCTURE)",
-   "department": "PROGRAM MANAGEMENT",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 164382.4,
-    "max": 247769.6,
-    "interval": "year"
-   },
-   "posted": "2026-12-03",
-   "closes": "2026-12-17",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5568429-0",
-   "summary": "Plans, directs, and manages diverse teams and major projects within Metro, including large capital projects or management of other types of large projects or programs. Position Overview: The Deputy Executive Officer, Project Management will lead a Program Management team responsible for upgrading Metro Facilities to support the battery electric bus fleet on behalf of Metro Operations and will be i",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "scag:5558768",
-   "agency": "scag",
-   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (TRANSIT)",
-   "department": "PROGRAM MANAGEMENT",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 148200,
-    "max": 222268.8,
-    "interval": "year"
-   },
-   "posted": "2026-11-23",
-   "closes": "2026-12-14",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5558768-0",
-   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. The Director leads Metro’s quality management program for major transit capital projects, overseeing quality during design, construction, testing, and start-up of rail lines, stations, tunnels, and systems. They will also directs a team of agency and consultant qual",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-12"
-  },
-  {
-   "id": "scag:5555531",
-   "agency": "scag",
-   "title": "SENIOR MANAGER, TRANSPORTATION OPERATIONS",
-   "department": "OPERATIONS",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 120556.8,
-    "max": 180835.2,
-    "interval": "year"
-   },
-   "posted": "2026-11-19",
-   "closes": "2026-12-18",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5555531-0",
-   "summary": "Assists with the overall management of activities of an operating bus transportation division to ensure that all performance and safety measures are met; maintains adherence to Metro rules, policies, and procedures in support of the agency's goals and objectives, efficiency of operation, cost effectiveness, and positive management-labor relations. Recruitment Timelines: Exams are projected to be s",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-12"
-  },
   {
    "id": "sf:3743990017412521",
    "agency": "sf",
@@ -2340,6 +2244,31 @@
    "internalOnly": false,
    "categories": [
     "engineering"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-11-06"
+  },
+  {
+   "id": "concord:5446532",
+   "agency": "concord",
+   "title": "Senior Civil Engineer (Construction Manager)",
+   "department": "Community Development",
+   "location": "City of Concord",
+   "jobType": "Full Time",
+   "salary": {
+    "min": 67.32,
+    "max": 92.57,
+    "interval": "hour"
+   },
+   "posted": "2026-08-21",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/concord/jobs/5446532-0",
+   "summary": "***OPEN & PROMOTIONAL JOB OPPORTUNITY*** Senior Civil Engineer (Construction Manager) The City of Concord is seeking to fill one Senior Civil Engineer (Construction Manager) in the Engineering Division of the Community Development Department. The Construction Manager should be a registered Professional Engineer (PE) with extensive technical knowledge and experience with the construction associated",
+   "internalOnly": false,
+   "categories": [
+    "engineering",
+    "pm"
    ],
    "core": false,
    "region": "norcal",
