@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:17:58.561Z",
+ "updated": "2026-12-15T11:41:10.122Z",
  "regions": [
   {
    "id": "socal",
@@ -366,107 +366,93 @@
   {
    "id": "lacity",
    "name": "City of Los Angeles",
-   "ok": true,
-   "total": 46,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
-   "ok": true,
-   "total": 419,
-   "listed": 10
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "metro",
    "name": "LA Metro",
-   "ok": true,
-   "total": 20,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
-   "ok": true,
-   "total": 3,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
-   "ok": true,
-   "total": 0,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 14,
+   "total": 13,
    "listed": 4
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
-   "ok": true,
-   "total": 24,
-   "listed": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
-   "ok": true,
-   "total": 22,
-   "listed": 5
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
-   "ok": true,
-   "total": 5,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
-   "ok": true,
-   "total": 4,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
-   "ok": true,
-   "total": 12,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
-   "ok": true,
-   "total": 7,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
-   "ok": true,
-   "total": 0,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
-   "ok": true,
-   "total": 5,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
-   "ok": true,
-   "total": 30,
-   "listed": 5
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "inglewood",
@@ -486,235 +472,230 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 181,
+   "total": 185,
    "listed": 12
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
-   "ok": true,
-   "total": 34,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sanjose",
    "name": "City of San José",
-   "ok": true,
-   "total": 44,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
-   "ok": true,
-   "total": 40,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "emeryville",
    "name": "City of Emeryville",
-   "ok": true,
-   "total": 9,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
-   "ok": true,
-   "total": 18,
-   "listed": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "fremont",
    "name": "City of Fremont",
-   "ok": true,
-   "total": 16,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
-   "ok": true,
-   "total": 12,
-   "listed": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "alameda",
    "name": "City of Alameda",
-   "ok": true,
-   "total": 16,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "richmond",
    "name": "City of Richmond",
-   "ok": true,
-   "total": 15,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "concord",
    "name": "City of Concord",
-   "ok": true,
-   "total": 20,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
-   "ok": true,
-   "total": 2,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "paloalto",
    "name": "City of Palo Alto",
-   "ok": true,
-   "total": 9,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "mountainview",
    "name": "City of Mountain View",
-   "ok": true,
-   "total": 4,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
-   "ok": true,
-   "total": 18,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
-   "ok": true,
-   "total": 3,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
-   "ok": true,
-   "total": 7,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "petaluma",
    "name": "City of Petaluma",
-   "ok": true,
-   "total": 3,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
-   "ok": true,
-   "total": 38,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
-   "ok": true,
-   "total": 80,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
-   "ok": true,
-   "total": 66,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "marin",
    "name": "County of Marin",
-   "ok": true,
-   "total": 33,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
-   "ok": true,
-   "total": 30,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "solano",
    "name": "County of Solano",
-   "ok": true,
-   "total": 58,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "napa",
    "name": "County of Napa",
-   "ok": true,
-   "total": 17,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "bart",
    "name": "BART",
-   "ok": true,
-   "total": 19,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
-   "ok": true,
-   "total": 6,
-   "listed": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 8,
+   "total": 5,
    "listed": 3
   },
   {
    "id": "actransit",
    "name": "AC Transit",
-   "ok": true,
-   "total": 7,
-   "listed": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
-   "ok": true,
-   "total": 17,
-   "listed": 5
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
-   "ok": true,
-   "total": 10,
-   "listed": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 15,
-   "listed": 4
+   "total": 12,
+   "listed": 3
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 23,
-   "listed": 9
+   "total": 22,
+   "listed": 8
   }
  ],
  "jobs": [
+  {
+   "id": "caltrans:542830",
+   "agency": "caltrans7",
+   "title": "Maintenance TMS Engineer",
+   "department": "TRANSPORTATION ENGINEER (ELECTRICAL)",
+   "location": "Los Angeles County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 6488,
+    "max": 12152,
+    "interval": "month"
+   },
+   "posted": "2026-12-14",
+   "closes": "2026-12-24",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542830",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-15"
+  },
   {
    "id": "sf:3743990017412521",
    "agency": "sf",
@@ -1414,30 +1395,6 @@
    "firstSeen": "2026-12-05"
   },
   {
-   "id": "caltrans:541799",
-   "agency": "caltrans4",
-   "title": "Capital Finance & Project Control Branch Chief",
-   "department": "SUPERVISOR I",
-   "location": "Alameda County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 7172,
-    "max": 8910,
-    "interval": "month"
-   },
-   "posted": "2026-12-04",
-   "closes": "2026-12-14",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541799",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-04"
-  },
-  {
    "id": "caltrans:540737",
    "agency": "caltrans4",
    "title": "Strategic Investment Planning Senior",
@@ -1622,54 +1579,6 @@
    "firstSeen": "2026-11-24"
   },
   {
-   "id": "metro:5558768",
-   "agency": "metro",
-   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (TRANSIT)",
-   "department": "PROGRAM MANAGEMENT",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 148200,
-    "max": 222268.8,
-    "interval": "year"
-   },
-   "posted": "2026-11-23",
-   "closes": "2026-12-14",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5558768-0",
-   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. The Director leads Metro’s quality management program for major transit capital projects, overseeing quality during design, construction, testing, and start-up of rail lines, stations, tunnels, and systems. They will also directs a team of agency and consultant qual",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "caltrans:540820",
-   "agency": "caltrans7",
-   "title": "District 7 Stormwater NPDES Coordinator",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Los Angeles County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-23",
-   "closes": "2026-12-14",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540820",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-23"
-  },
-  {
    "id": "santaclara:5554512",
    "agency": "santaclara",
    "title": "Associate Engineer (Civil)",
@@ -1814,30 +1723,6 @@
    "firstSeen": "2026-11-18"
   },
   {
-   "id": "hayward:5550280",
-   "agency": "hayward",
-   "title": "Senior Transportation Engineer",
-   "department": "Public Works & Utilities",
-   "location": "Hayward City Hall - 777 B Street, Hayward",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 76.85,
-    "max": 93.39,
-    "interval": "hour"
-   },
-   "posted": "2026-11-16",
-   "closes": "2026-12-14",
-   "url": "https://www.governmentjobs.com/careers/haywardca/jobs/5550280-0",
-   "summary": "DEADLINE TO APPLY: Apply by Monday, December 14, 2026 at 11:59PM. THE POSITION: Hayward is excited to announce an opportunity to join its progressive and dynamic Transportation Division as the Senior Transportation Engineer. Reporting to the Deputy Director of Public Works – Transportation, Principal Transportation Engineer, or assigned supervisor, the Senior Transportation Engineer will manage th",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-18"
-  },
-  {
    "id": "caltrans:539119",
    "agency": "caltrans7",
    "title": "Area Engineer",
@@ -1954,30 +1839,6 @@
    "firstSeen": "2026-11-12"
   },
   {
-   "id": "caltrans:538756",
-   "agency": "caltranshq",
-   "title": "Complete Streets Liaison",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-12",
-   "closes": "2026-12-14",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538756",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-12"
-  },
-  {
    "id": "sf:3743990016732506",
    "agency": "sf",
    "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (Level 1)",
@@ -2056,54 +1917,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-07"
-  },
-  {
-   "id": "berkeley:5533717",
-   "agency": "berkeley",
-   "title": "Supervising Civil Engineer",
-   "department": "City-Wide",
-   "location": "Berkeley",
-   "jobType": "Career",
-   "salary": {
-    "min": 78.1655,
-    "max": 94.3818,
-    "interval": "hour"
-   },
-   "posted": "2026-12-07",
-   "closes": "2026-12-14",
-   "url": "https://www.governmentjobs.com/careers/berkeley/jobs/5533717-0",
-   "summary": "The City of Berkeley invites you to apply for the position of Supervising Civil Engineer! The current vacancy will be assigned to the City’s Public Works Department, Facilities Engineering Program or Parks, Recreation & Waterfront Department, Capital Projects Division, supporting the planning, design, bidding, and construction of the rehabilitation, renovation, or replacement of City-owned buildin",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "samtrans:5536244",
-   "agency": "samtrans",
-   "title": "Associate Director, Engineering (Capital Projects)",
-   "department": "Bus Operations",
-   "location": "Millbrae, CA",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 173990,
-    "max": 243585,
-    "interval": "year"
-   },
-   "posted": "2026-10-30",
-   "closes": "2026-12-13",
-   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5536244-0",
-   "summary": "The Associate Director, Engineering (Capital Projects) will be responsible for the engineering functions that support infrastructure and capital projects for the San Mateo County Transit District (SamTrans). The Bus Infrastructure and Capital Projects Department oversees the delivery of major bus fleet and facilities infrastructure projects for SamTrans. The department’s projects include design an",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
   },
   {
    "id": "fremont:5534699",
