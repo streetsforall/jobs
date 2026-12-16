@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:41:10.122Z",
+ "updated": "2026-12-16T07:09:48.570Z",
  "regions": [
   {
    "id": "socal",
@@ -366,93 +366,107 @@
   {
    "id": "lacity",
    "name": "City of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 46,
+   "listed": 2
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 416,
+   "listed": 9
   },
   {
    "id": "metro",
    "name": "LA Metro",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 20,
+   "listed": 4
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 1
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 13,
+   "total": 16,
    "listed": 4
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 24,
+   "listed": 3
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 20,
+   "listed": 5
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 1
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 0
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 12,
+   "listed": 0
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 0
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 1,
+   "listed": 0
   },
   {
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 0
   },
   {
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 28,
+   "listed": 5
   },
   {
    "id": "inglewood",
@@ -472,164 +486,190 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 185,
-   "listed": 12
+   "total": 192,
+   "listed": 13
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 38,
+   "listed": 4
   },
   {
    "id": "sanjose",
    "name": "City of San José",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 42,
+   "listed": 1
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 38,
+   "listed": 1
   },
   {
    "id": "emeryville",
    "name": "City of Emeryville",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 9,
+   "listed": 0
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 2
   },
   {
    "id": "fremont",
    "name": "City of Fremont",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 4
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 11,
+   "listed": 3
   },
   {
    "id": "alameda",
    "name": "City of Alameda",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 0
   },
   {
    "id": "richmond",
    "name": "City of Richmond",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 0
   },
   {
    "id": "concord",
    "name": "City of Concord",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 19,
+   "listed": 1
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 2,
+   "listed": 0
   },
   {
    "id": "paloalto",
    "name": "City of Palo Alto",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 0
   },
   {
    "id": "mountainview",
    "name": "City of Mountain View",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 4,
+   "listed": 0
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 20,
+   "listed": 0
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 2,
+   "listed": 0
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 0
   },
   {
    "id": "petaluma",
    "name": "City of Petaluma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 39,
+   "listed": 1
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 77,
+   "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 68,
+   "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 34,
+   "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 29,
+   "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 57,
+   "listed": 2
   },
   {
    "id": "napa",
    "name": "County of Napa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 2
   },
   {
    "id": "bart",
    "name": "BART",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 26,
+   "listed": 0
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 6,
+   "listed": 0
   },
   {
    "id": "mtc",
@@ -641,37 +681,60 @@
   {
    "id": "actransit",
    "name": "AC Transit",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 1
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 4
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 10,
+   "listed": 2
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 12,
+   "total": 13,
    "listed": 3
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 22,
+   "total": 23,
    "listed": 8
   }
  ],
  "jobs": [
+  {
+   "id": "sf:3743990017472476",
+   "agency": "sf",
+   "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
+   "department": "City Planning",
+   "location": "San Francisco, CA",
+   "jobType": "Full-time",
+   "salary": null,
+   "posted": "2026-12-16",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017472476",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-15"
+  },
   {
    "id": "caltrans:542830",
    "agency": "caltrans7",
@@ -685,7 +748,7 @@
     "interval": "month"
    },
    "posted": "2026-12-14",
-   "closes": "2026-12-24",
+   "closes": "2027-01-08",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542830",
    "summary": "",
    "internalOnly": false,
@@ -694,6 +757,30 @@
    ],
    "core": true,
    "region": "socal",
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "napa:5573632",
+   "agency": "napa",
+   "title": "Junior/Assistant/Associate Engineer (Public Works)",
+   "department": "Public Works",
+   "location": "County Administration - 1195 Third Street, Napa",
+   "jobType": "Full Time",
+   "salary": {
+    "min": 52.58,
+    "max": 77.12,
+    "interval": "hour"
+   },
+   "posted": "2026-12-14",
+   "closes": "2027-01-18",
+   "url": "https://www.governmentjobs.com/careers/napacounty/jobs/5573632-0",
+   "summary": "Napa County is home to 140,000 residents who share a strong sense of community and a legacy of preserving and protecting our rich agricultural heritage. Located in the heart of California's preeminent wine region, the Napa Valley is also part of the dynamic San Francisco Bay Metropolitan Area. With its sunny Mediterranean climate and proximity to the mountains and ocean, the Napa Valley offers res",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
    "firstSeen": "2026-12-15"
   },
   {
@@ -1000,30 +1087,6 @@
    ],
    "core": false,
    "region": "norcal",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "lacounty:5550587",
-   "agency": "lacounty",
-   "title": "GEOGRAPHIC INFORMATION SYSTEMS TECHNICIAN II",
-   "department": "PUBLIC WORKS",
-   "location": "Los Angeles County",
-   "jobType": "Full time",
-   "salary": {
-    "min": 6891.28,
-    "max": 8796.46,
-    "interval": "month"
-   },
-   "posted": "2026-12-07",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5550587-0",
-   "summary": "EXAM NUMBER C4411C FILING PERIOD We will be accepting online applications from Tuesday, December 8, 2026, at 8:00 a.m. (PT) – Continuous. We will keep accepting applications until the position is filled. The application window may close unexpectedly once we have enough qualified candidates. TYPE OF RECRUITMENT We welcome applications from anyone. Why work for us? With almost than 10 million reside",
-   "internalOnly": false,
-   "categories": [
-    "gis"
-   ],
-   "core": true,
-   "region": "socal",
    "firstSeen": "2026-12-10"
   },
   {
@@ -1577,6 +1640,30 @@
    "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "metro:5558768",
+   "agency": "metro",
+   "title": "SENIOR DIRECTOR, QUALITY MANAGEMENT (TRANSIT)",
+   "department": "PROGRAM MANAGEMENT",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 148200,
+    "max": 222268.8,
+    "interval": "year"
+   },
+   "posted": "2026-11-23",
+   "closes": "2026-12-16",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5558768-0",
+   "summary": "Directs and administers quality management programs in design, construction, and start-up operations of major Metro capital projects. The Director leads Metro’s quality management program for major transit capital projects, overseeing quality during design, construction, testing, and start-up of rail lines, stations, tunnels, and systems. They will also directs a team of agency and consultant qual",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-11-23"
   },
   {
    "id": "santaclara:5554512",
