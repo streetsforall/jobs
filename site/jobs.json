@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:16:37.257Z",
+ "updated": "2026-12-18T19:14:21.974Z",
  "regions": [
   {
    "id": "socal",
@@ -367,22 +367,22 @@
    "id": "lacity",
    "name": "City of Los Angeles",
    "ok": true,
-   "total": 46,
+   "total": 44,
    "listed": 2
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 416,
-   "listed": 9
+   "total": 415,
+   "listed": 8
   },
   {
    "id": "metro",
    "name": "LA Metro",
    "ok": true,
-   "total": 20,
-   "listed": 3
+   "total": 18,
+   "listed": 2
   },
   {
    "id": "metrolink",
@@ -402,21 +402,21 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 16,
+   "total": 14,
    "listed": 4
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 25,
+   "total": 26,
    "listed": 5
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
    "ok": true,
-   "total": 20,
+   "total": 18,
    "listed": 5
   },
   {
@@ -437,7 +437,7 @@
    "id": "burbank",
    "name": "City of Burbank",
    "ok": true,
-   "total": 12,
+   "total": 14,
    "listed": 0
   },
   {
@@ -451,8 +451,8 @@
    "id": "weho",
    "name": "City of West Hollywood",
    "ok": true,
-   "total": 46,
-   "listed": 2
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "beverlyhills",
@@ -465,7 +465,7 @@
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
    "ok": true,
-   "total": 20,
+   "total": 27,
    "listed": 5
   },
   {
@@ -486,22 +486,22 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 186,
+   "total": 184,
    "listed": 12
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
    "ok": true,
-   "total": 39,
-   "listed": 4
+   "total": 37,
+   "listed": 3
   },
   {
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 44,
-   "listed": 1
+   "total": 47,
+   "listed": 2
   },
   {
    "id": "santaclara",
@@ -535,8 +535,8 @@
    "id": "hayward",
    "name": "City of Hayward",
    "ok": true,
-   "total": 9,
-   "listed": 1
+   "total": 10,
+   "listed": 0
   },
   {
    "id": "alameda",
@@ -549,7 +549,7 @@
    "id": "richmond",
    "name": "City of Richmond",
    "ok": true,
-   "total": 15,
+   "total": 13,
    "listed": 0
   },
   {
@@ -570,7 +570,7 @@
    "id": "paloalto",
    "name": "City of Palo Alto",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "listed": 0
   },
   {
@@ -612,49 +612,49 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 40,
+   "total": 42,
    "listed": 0
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 77,
+   "total": 78,
    "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 71,
+   "total": 73,
    "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 34,
+   "total": 35,
    "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
    "ok": true,
-   "total": 31,
+   "total": 33,
    "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
    "ok": true,
-   "total": 57,
+   "total": 59,
    "listed": 2
   },
   {
    "id": "napa",
    "name": "County of Napa",
    "ok": true,
-   "total": 16,
+   "total": 17,
    "listed": 2
   },
   {
@@ -668,42 +668,42 @@
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
    "ok": true,
-   "total": 6,
+   "total": 5,
    "listed": 0
   },
   {
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 5,
-   "listed": 3
+   "total": 6,
+   "listed": 4
   },
   {
    "id": "actransit",
    "name": "AC Transit",
    "ok": true,
-   "total": 8,
+   "total": 7,
    "listed": 1
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
    "ok": true,
-   "total": 9,
-   "listed": 2
+   "total": 14,
+   "listed": 3
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
    "ok": true,
-   "total": 9,
+   "total": 8,
    "listed": 2
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 13,
+   "total": 14,
    "listed": 4
   },
   {
@@ -715,6 +715,50 @@
   }
  ],
  "jobs": [
+  {
+   "id": "mtc:248",
+   "agency": "mtc",
+   "title": "Legislation & Public Affairs Section Administrator",
+   "department": "",
+   "location": "San Francisco, CA, United States",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-12-18",
+   "closes": null,
+   "url": "https://iazcqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/248",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "sanjose:5584942",
+   "agency": "sanjose",
+   "title": "Deputy Public Information Officer (Assistant to the City Manager)",
+   "department": "City Manager",
+   "location": "San Jose",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 142786.8,
+    "max": 222272.44,
+    "interval": "year"
+   },
+   "posted": "2026-12-17",
+   "closes": "2027-01-08",
+   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5584942-0",
+   "summary": "The City Manager’s Office provides strategic leadership that supports the Mayor and City Council and motivates the organization to deliver high-quality services that meet the community’s needs. The City Manager’s Office of Communications directs and implements the City’s communications strategy to inform and engage the public. The Office focuses on communicating the City Manager’s priorities; cond",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-18"
+  },
   {
    "id": "sf:3743990017509836",
    "agency": "sf",
@@ -804,222 +848,6 @@
     "pm"
    ],
    "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "torrance:5574252",
-   "agency": "torrance",
-   "title": "Program Coordinator II (Public Health – Community Engagement Programs – Limited Term)",
-   "department": "Public Health",
-   "location": "City of Pasadena",
-   "jobType": "Limited Term",
-   "salary": {
-    "min": 97269,
-    "max": 121586,
-    "interval": "year"
-   },
-   "posted": "2026-12-10",
-   "closes": "2026-12-24",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574252-0",
-   "summary": "The Pasadena Public Health Department seeks a Program Coordinator II to lead the Community Engagement Program and establish consistent, data-driven approaches to stakeholder engagement across the City. This position will play a critical role in strengthening partnerships with community members, organizations, and City departments while enhancing public participation, improving communication, and p",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "torrance:5574596",
-   "agency": "torrance",
-   "title": "Assistant Engineer (Capital Improvement Program)",
-   "department": "Public Works",
-   "location": "Pasadena City Hall",
-   "jobType": "Full -Time",
-   "salary": {
-    "min": 100044,
-    "max": 125055,
-    "interval": "year"
-   },
-   "posted": "2026-12-10",
-   "closes": "2026-12-24",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574596-0",
-   "summary": "The City of Pasadena Public Works Department is currently seeking an Assistant Engineer. Under general supervision, this position performs a variety of professional engineering work in the field and office; coordinates, assists, assigns, and oversees the work of professional and technical staff in engineering activities; manages capital projects; and performs related work as assigned. Assistant En",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "torrance:5553175",
-   "agency": "torrance",
-   "title": "Principal Engineer (City Traffic Engineer)",
-   "department": "Transportation",
-   "location": "City of Pasadena",
-   "jobType": "2025 - REGULAR FULLTIME 40+ HRS A WK",
-   "salary": {
-    "min": 157007,
-    "max": 196258,
-    "interval": "year"
-   },
-   "posted": "2026-11-19",
-   "closes": "2026-12-31",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5553175-0",
-   "summary": "The City of Pasadena Department of Transportation is seeking a visionary Principal Traffic Engineer to lead, supervise, and manage the Mobility Engineering and Operations Division. This key leadership position oversees a multidisciplinary team of engineers and planners dedicated to implementing innovative, multimodal transportation solutions that address the City's evolving mobility needs. Respons",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "samtrans:5545089",
-   "agency": "samtrans",
-   "title": "Ferry Maintenance Planner",
-   "department": "Ferry Division",
-   "location": "101 East Sir Francis Drake Blvd., Larkspur",
-   "jobType": "Regular, Full-Time",
-   "salary": {
-    "min": 59.08,
-    "max": 71.4,
-    "interval": "hour"
-   },
-   "posted": "2026-11-13",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/goldengate/jobs/5545089-0",
-   "summary": "Under general direction of the Ferry Maintenance Manager, this position will be responsible for developing and implementing comprehensive maintenance job plans for our fleet of passenger ferries and facilities. The Ferry Maintenance Planner is responsible for all aspects of the planning process with the goal of improving workforce productivity and work quality by eliminating potential delays and o",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "samtrans:5489693",
-   "agency": "samtrans",
-   "title": "Manager of Traffic Engineering & Transit Facilities",
-   "department": "District Division",
-   "location": "1011 Andersen Drive, San Rafael",
-   "jobType": "Regular, Full-Time",
-   "salary": {
-    "min": 79.82,
-    "max": 96.46,
-    "interval": "hour"
-   },
-   "posted": "2026-09-22",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/goldengate/jobs/5489693-0",
-   "summary": "A leadership opportunity for an experienced professional in traffic engineering, transportation planning, and transit facilities, with a valid California Civil Engineer (C.E.) or Traffic Engineer (T.E.) license. Under general direction from the Director of Planning, manages projects, leads and supervises staff or consultants and performs difficult and complex traffic engineering and transit facili",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "torrance:5461824",
-   "agency": "torrance",
-   "title": "Senior GIS Analyst",
-   "department": "Information Technology",
-   "location": "Pasadena City Hall",
-   "jobType": "Full -Time",
-   "salary": {
-    "min": 106688,
-    "max": 133360,
-    "interval": "year"
-   },
-   "posted": "2026-08-27",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5461824-0",
-   "summary": "The City of Pasadena’s Department of Information Technology is currently seeking a Senior GIS Analyst to assist in the design, development, analysis, implementation, and maintenance of the city's Geographic Information System. Under general supervision, the Senior GIS Analyst performs professional duties in support of City and departmental GIS databases and geographic information systems capabilit",
-   "internalOnly": false,
-   "categories": [
-    "gis"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "torrance:5451581",
-   "agency": "torrance",
-   "title": "Construction Inspector I/II",
-   "department": "Water & Power",
-   "location": "City of Pasadena",
-   "jobType": "Full -Time",
-   "salary": {
-    "min": 87410,
-    "max": 109262,
-    "interval": "year"
-   },
-   "posted": "2026-08-20",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5451581-0",
-   "summary": "Construction Inspector I $38.20 - $47.75 Hourly $79,464.00 - $99,329.00 Annually Construction Inspector II $42.02 - $52.52 Hourly $87,410.00 - $109,262.00 Annually The City of Pasadena, Water and Power Department is seeking qualified applicants for the position of Construction Inspector I/II. Reporting to Capital Project Manager, the Construction Inspector I/II reviews contract specifications and ",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "weho:5219744",
-   "agency": "weho",
-   "title": "CIVIL ENGINEERING DRAFTING TECHNICIAN 7232 (E) (REVISED 08-12-2026)",
-   "department": "ALL DEPARTMENTS",
-   "location": "CITY OF LOS ANGELES",
-   "jobType": "FULL-TIME",
-   "salary": {
-    "min": 71367,
-    "max": 120373,
-    "interval": "year"
-   },
-   "posted": "2026-08-14",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/lacity/jobs/5219744-0",
-   "summary": "ANNUAL SALARY $71,367 to $104,358 The salary in the Los Angeles World Airports and the Harbor Department is $77,757 to $113,670 The salary in the Department of Water and Power is $89,136 to $110,726; $92,832 to $115,341; $94,795 to $117,763; $96,904 to $120,373 NOTES: Annual salary is at the start of the pay range. The current salary range is subject to change. Please confirm the starting salary w",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "weho:4791742",
-   "agency": "weho",
-   "title": "CIVIL ENGINEERING DRAFTING TECHNICIAN 7232 (C) (REVISED 07-31-2025)",
-   "department": "ALL DEPARTMENTS",
-   "location": "CITY OF LOS ANGELES",
-   "jobType": "FULL-TIME",
-   "salary": {
-    "min": 67922,
-    "max": 117095,
-    "interval": "year"
-   },
-   "posted": "2025-02-07",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/lacity/jobs/4791742-0",
-   "summary": "ANNUAL SALARY $67,922 to $99,305 The salary in the Los Angeles World Airports and the Harbor Department is $74,019 to $108,179 The salary in the Department of Water and Power is $86,714 to $107,719; $90,306 to $112, 209; $92,206 to $114,547; $94,231 to $117,095 NOTES: Annual salary is at the start of the pay range. The current salary range is subject to change. Please confirm the starting salary w",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
    "region": "socal",
    "firstSeen": "2026-12-17"
   },
@@ -1230,6 +1058,30 @@
    "firstSeen": "2026-12-11"
   },
   {
+   "id": "samtrans:5578603",
+   "agency": "samtrans",
+   "title": "Assistant Transportation Planner",
+   "department": "Planning",
+   "location": "Millbrae, CA",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 87877,
+    "max": 123027,
+    "interval": "year"
+   },
+   "posted": "2026-12-11",
+   "closes": "2027-01-10",
+   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5578603-0",
+   "summary": "The Assistant Transportation Planner (Service Planning & Scheduling) is an entry level position that reports directly to the Senior Transportation Planner and supports the planning, design, and evaluation of bus and microtransit service for the San Mateo County Transit District (SamTrans). This is the entry level in the Planning Analyst series. Positions at this level perform professional transpor",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-11"
+  },
+  {
    "id": "caltrans:542708",
    "agency": "caltranshq",
    "title": "ASSOCIATE TRANSPORTATION PLANNER",
@@ -1317,30 +1169,6 @@
    "closes": "2026-12-24",
    "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574596-0",
    "summary": "The City of Pasadena Public Works Department is currently seeking an Assistant Engineer. Under general supervision, this position performs a variety of professional engineering work in the field and office; coordinates, assists, assigns, and oversees the work of professional and technical staff in engineering activities; manages capital projects; and performs related work as assigned. Assistant En",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "lacounty:5567658",
-   "agency": "lacounty",
-   "title": "HEAD CONSTRUCTION INSPECTOR / Emergency Appointment Fire",
-   "department": "PUBLIC WORKS",
-   "location": "Los Angeles County",
-   "jobType": "Full time",
-   "salary": {
-    "min": 8774.64,
-    "max": 11200.64,
-    "interval": "month"
-   },
-   "posted": "2026-12-09",
-   "closes": "2026-12-17",
-   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5567658-0",
-   "summary": "TYPE OF RECRUITMENT: OPEN COMPETITIVE - EMERGENCY We will be accepting online applications from Thursday, December 10, 2026, at 8:00 a.m. (PT) until Thursday, December 17, 2026, 5:00 p.m. (PT). All applications must be received before 5:00 p.m. (PT) on Thursday, December 17, 2026, to be accepted. EXAM NUMBER: C4199C-FR The LA County Board of Supervisors has unanimously ratified a Proclamation of L",
    "internalOnly": false,
    "categories": [
     "pm"
@@ -1626,54 +1454,6 @@
    "firstSeen": "2026-12-05"
   },
   {
-   "id": "oakland:5563919",
-   "agency": "oakland",
-   "title": "Assistant Director, Department of Transportation",
-   "department": "Department of Transportation",
-   "location": "Oakland",
-   "jobType": "Full Time Exempt from Civil Service",
-   "salary": {
-    "min": 16691.82,
-    "max": 20492.67,
-    "interval": "month"
-   },
-   "posted": "2026-12-04",
-   "closes": "2026-12-17",
-   "url": "https://www.governmentjobs.com/careers/oaklandca/jobs/5563919-0",
-   "summary": "The City of Oakland is an equal-opportunity employer that values workforce diversity, inclusion, and equity. Oakland has a long history of activism around issues of justice and equity. Both oppression and this resistance to oppression have shaped the city’s historical roots and the lives of its residents to this day. As public servants in one of the most diverse cities in the nation, we strive to ",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-05"
-  },
-  {
-   "id": "metro:5568429",
-   "agency": "metro",
-   "title": "DEPUTY EXECUTIVE OFFICER, PROJECT MANAGEMENT (ZEB CHARGING INFRASTRUCTURE)",
-   "department": "PROGRAM MANAGEMENT",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 164382.4,
-    "max": 247769.6,
-    "interval": "year"
-   },
-   "posted": "2026-12-03",
-   "closes": "2026-12-17",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5568429-0",
-   "summary": "Plans, directs, and manages diverse teams and major projects within Metro, including large capital projects or management of other types of large projects or programs. Position Overview: The Deputy Executive Officer, Project Management will lead a Program Management team responsible for upgrading Metro Facilities to support the battery electric bus fleet on behalf of Metro Operations and will be i",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-05"
-  },
-  {
    "id": "actransit:5434702",
    "agency": "actransit",
    "title": "Project Manager II (Capital Projects)",
@@ -1811,30 +1591,6 @@
    ],
    "core": false,
    "region": "socal",
-   "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "hayward:5556171",
-   "agency": "hayward",
-   "title": "Construction Inspector",
-   "department": "Public Works & Utilities",
-   "location": "Hayward City Hall - 777 B Street, Hayward",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 52.15,
-    "max": 63.36,
-    "interval": "hour"
-   },
-   "posted": "2026-11-24",
-   "closes": "2026-12-17",
-   "url": "https://www.governmentjobs.com/careers/haywardca/jobs/5556171-0",
-   "summary": "DEADLINE TO APPLY: Thursday, December 17th, 2026 at 11:59 PM THE DEPARTMENT The Department of Public Works and Utilities is comprised of six divisions that work collaboratively to develop, build, operate, and maintain Hayward's infrastructure. The Department is responsible for providing engineering and transportation support to City operating departments and divisions and for implementation of the",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
    "firstSeen": "2026-11-27"
   },
   {
@@ -2415,6 +2171,30 @@
    "firstSeen": "2026-11-06"
   },
   {
+   "id": "samtrans:5396765",
+   "agency": "samtrans",
+   "title": "Principal Transportation Planner/Principal Transportation Engineer (Major Corridors)",
+   "department": "Planning",
+   "location": "Millbrae, CA",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 114493,
+    "max": 171739,
+    "interval": "year"
+   },
+   "posted": "2026-07-03",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5396765-0",
+   "summary": "This is an exciting and rare opportunity to help shape transportation improvements along some of the Peninsula’s most important corridors through complex, high-visibility projects that require strong coordination across agencies, jurisdictions, and stakeholder groups. Limited-Term Appointment: This is a limited-term position. The duration of the assignment is contingent upon project length and fun",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-11-06"
+  },
+  {
    "id": "sf:3743990013647436",
    "agency": "sf",
    "title": "Resident Engineer (Civil Engineer) - Transit Division - SF Municipal Transportation Agency (5241)",
@@ -2483,6 +2263,30 @@
    "firstSeen": "2026-11-06"
   },
   {
+   "id": "samtrans:5238313",
+   "agency": "samtrans",
+   "title": "Senior Project Manager",
+   "department": "Rail",
+   "location": "Millbrae, CA",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 157814,
+    "max": 220939,
+    "interval": "year"
+   },
+   "posted": "2026-02-13",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5238313-0",
+   "summary": "The Senior Project Manager reports to the Director, Capital Program Delivery Infrastructure, and is responsible for developing, managing, and delivering of rail capital projects from capital planning, design, construction, and close out phases for the Peninsula Corridor Joint Powers Board (Caltrain).",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-11-06"
+  },
+  {
    "id": "berkeley:3801567",
    "agency": "berkeley",
    "title": "Associate Civil Engineer",
@@ -2505,6 +2309,79 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-06"
+  },
+  {
+   "id": "torrance:5510021",
+   "agency": "torrance",
+   "title": "PLANNING ASSOCIATE (REISSUE)",
+   "department": "COMMUNITY DEVELOPMENT",
+   "location": "Torrance",
+   "jobType": "Permanent Full-time",
+   "salary": {
+    "min": 42.78,
+    "max": 54.62,
+    "interval": "hour"
+   },
+   "posted": "2026-10-28",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/torranceca/jobs/5510021-0",
+   "summary": "WE STRONGLY ENCOURAGE APPLICANTS TO READ THE JOB ANNOUNCEMENT IN ITS ENTIRETY BEFORE SUBMITTING AN APPLICATION FOR THIS POSITION. ____________________________________________________________ The City of Torrance recognizes the principles of diversity and inclusion, and strives to ensure equal opportunities for its workforce, applicants and community members. If you are a person who wants to make a",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-11-05"
+  },
+  {
+   "id": "torrance:5524315",
+   "agency": "torrance",
+   "title": "GEOGRAPHIC INFORMATION SYSTEMS (GIS) ADMINISTRATOR",
+   "department": "INFORMATION TECHNOLOGY",
+   "location": "Torrance",
+   "jobType": "Permanent Full-time",
+   "salary": {
+    "min": 50.83,
+    "max": 68.16,
+    "interval": "hour"
+   },
+   "posted": "2026-10-23",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/torranceca/jobs/5524315-0",
+   "summary": "WE STRONGLY ENCOURAGE APPLICANTS TO READ THE JOB ANNOUNCEMENT IN ITS ENTIRETY BEFORE SUBMITTING AN APPLICATION FOR THIS POSITION. The City of Torrance recognizes the principles of diversity and inclusion, and strives to ensure equal opportunities for its workforce, applicants and community members. If you are a person who wants to make a difference, give back to your community, and be a voice for ",
+   "internalOnly": false,
+   "categories": [
+    "gis"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-11-05"
+  },
+  {
+   "id": "torrance:5509892",
+   "agency": "torrance",
+   "title": "ENGINEERING TECHNICIAN I (GIS - GEOGRAPHIC INFORMATION SYSTEMS)",
+   "department": "INFORMATION TECHNOLOGY",
+   "location": "Torrance",
+   "jobType": "Permanent Full-time",
+   "salary": {
+    "min": 27.97,
+    "max": 34.01,
+    "interval": "hour"
+   },
+   "posted": "2026-10-09",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/torranceca/jobs/5509892-0",
+   "summary": "WE STRONGLY ENCOURAGE APPLICANTS TO READ THE JOB ANNOUNCEMENT IN ITS ENTIRETY BEFORE SUBMITTING AN APPLICATION FOR THIS POSITION. ____________________________________________________________ The City of Torrance recognizes the principles of diversity and inclusion, and strives to ensure equal opportunities for its workforce, applicants and community members. If you are a person who wants to make a",
+   "internalOnly": false,
+   "categories": [
+    "engineering",
+    "gis"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-11-05"
   },
   {
    "id": "lacounty:5472714",
@@ -2741,6 +2618,54 @@
    "internalOnly": false,
    "categories": [
     "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-11-05"
+  },
+  {
+   "id": "torrance:5182381",
+   "agency": "torrance",
+   "title": "INTERACTIVE COMMUNICATIONS OFFICER (STAFF ASSISTANT) (ON-CALL/PART-TIME/AT-WILL)",
+   "department": "VARIES",
+   "location": "Torrance",
+   "jobType": "Recurrent - Variable Hours",
+   "salary": {
+    "min": 32,
+    "max": 45.06,
+    "interval": "hour"
+   },
+   "posted": "2025-12-29",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/torranceca/jobs/5182381-0",
+   "summary": "WE STRONGLY ENCOURAGE APPLICANTS TO READ THE JOB ANNOUNCEMENT IN ITS ENTIRETY BEFORE SUBMITTING AN APPLICATION FOR THIS POSITION. The City of Torrance recognizes the principles of diversity and inclusion, and strives to ensure equal opportunities for its workforce, applicants, and community members. If you are a person who wants to make a difference, give back to your community, and be a voice for",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-11-05"
+  },
+  {
+   "id": "torrance:5068434",
+   "agency": "torrance",
+   "title": "PUBLIC WORKS INSPECTOR (CAPITAL PROJECTS)",
+   "department": "PUBLIC WORKS",
+   "location": "Torrance",
+   "jobType": "Permanent Full-time",
+   "salary": {
+    "min": 36.76,
+    "max": 49.28,
+    "interval": "hour"
+   },
+   "posted": "2025-09-04",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/torranceca/jobs/5068434-0",
+   "summary": "WE STRONGLY ENCOURAGE APPLICANTS TO READ THE JOB ANNOUNCEMENT IN ITS ENTIRETY BEFORE SUBMITTING AN APPLICATION FOR THIS POSITION. The City of Torrance is recruiting for a Public Works Inspector, Capital Projects to be part of the Public Works Department's Engineering Division Team! The Department The Public Works Department is a dynamic organization that readily adapts to the needs of the Torrance",
+   "internalOnly": false,
+   "categories": [
+    "pm"
    ],
    "core": true,
    "region": "socal",
