@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:14:21.974Z",
+ "updated": "2026-12-19T18:46:19.444Z",
  "regions": [
   {
    "id": "socal",
@@ -374,21 +374,21 @@
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 415,
+   "total": 414,
    "listed": 8
   },
   {
    "id": "metro",
    "name": "LA Metro",
    "ok": true,
-   "total": 18,
-   "listed": 2
+   "total": 14,
+   "listed": 1
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
    "ok": true,
-   "total": 4,
+   "total": 3,
    "listed": 1
   },
   {
@@ -402,7 +402,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 14,
+   "total": 13,
    "listed": 4
   },
   {
@@ -423,21 +423,21 @@
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
    "ok": true,
-   "total": 8,
-   "listed": 1
+   "total": 6,
+   "listed": 0
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
    "ok": true,
-   "total": 5,
+   "total": 4,
    "listed": 0
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
    "ok": true,
-   "total": 14,
+   "total": 10,
    "listed": 0
   },
   {
@@ -465,8 +465,8 @@
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
    "ok": true,
-   "total": 27,
-   "listed": 5
+   "total": 28,
+   "listed": 6
   },
   {
    "id": "inglewood",
@@ -486,7 +486,7 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 184,
+   "total": 180,
    "listed": 12
   },
   {
@@ -500,8 +500,8 @@
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 47,
-   "listed": 2
+   "total": 48,
+   "listed": 4
   },
   {
    "id": "santaclara",
@@ -528,14 +528,14 @@
    "id": "fremont",
    "name": "City of Fremont",
    "ok": true,
-   "total": 16,
+   "total": 20,
    "listed": 4
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
    "ok": true,
-   "total": 10,
+   "total": 11,
    "listed": 0
   },
   {
@@ -570,7 +570,7 @@
    "id": "paloalto",
    "name": "City of Palo Alto",
    "ok": true,
-   "total": 9,
+   "total": 10,
    "listed": 0
   },
   {
@@ -584,7 +584,7 @@
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
    "ok": true,
-   "total": 21,
+   "total": 23,
    "listed": 0
   },
   {
@@ -612,14 +612,14 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 42,
+   "total": 44,
    "listed": 0
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 78,
+   "total": 77,
    "listed": 0
   },
   {
@@ -640,14 +640,14 @@
    "id": "sonoma",
    "name": "County of Sonoma",
    "ok": true,
-   "total": 33,
+   "total": 34,
    "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
    "ok": true,
-   "total": 59,
+   "total": 58,
    "listed": 2
   },
   {
@@ -661,7 +661,7 @@
    "id": "bart",
    "name": "BART",
    "ok": true,
-   "total": 26,
+   "total": 27,
    "listed": 0
   },
   {
@@ -689,8 +689,8 @@
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
    "ok": true,
-   "total": 14,
-   "listed": 3
+   "total": 18,
+   "listed": 4
   },
   {
    "id": "goldengate",
@@ -703,7 +703,7 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 14,
+   "total": 13,
    "listed": 4
   },
   {
@@ -711,10 +711,130 @@
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
    "total": 27,
-   "listed": 8
+   "listed": 9
   }
  ],
  "jobs": [
+  {
+   "id": "torrance:5557643",
+   "agency": "torrance",
+   "title": "ASSOCIATE ENGINEER (PUBLIC WORKS)",
+   "department": "PUBLIC WORKS",
+   "location": "Torrance",
+   "jobType": "Permanent Full-time",
+   "salary": {
+    "min": 53.97,
+    "max": 65.62,
+    "interval": "hour"
+   },
+   "posted": "2026-12-18",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/torranceca/jobs/5557643-0",
+   "summary": "WE STRONGLY ENCOURAGE APPLICANTS TO READ THE JOB ANNOUNCEMENT IN ITS ENTIRETY BEFORE SUBMITTING AN APPLICATION FOR THIS POSITION. The City of Torrance recognizes the principles of diversity and inclusion, and strives to ensure equal opportunities for its workforce, applicants and community members. If you are a person who wants to make a difference, give back to your community, and be a voice for ",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "sanjose:5586664",
+   "agency": "sanjose",
+   "title": "Council Assistant FT (Communications Specialist/Director) – Council District 2 Office",
+   "department": "Mayor and City Council",
+   "location": "San Jose",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 69582.24,
+    "max": 102800.88,
+    "interval": "year"
+   },
+   "posted": "2026-12-18",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5586664-0",
+   "summary": "The City of San Jose, the Capital of Silicon Valley, is one of the nation's best managed cities and one of the top ten cities in which to live, work, and do business. Moreover, San Jose is the center of cultural, government and economic activity for the region. The employees of the City of San Jose have embraced the following values: Integrity, Innovation, Excellence, Collaboration, Respect and Ce",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "sanjose:5586643",
+   "agency": "sanjose",
+   "title": "Council Assistant FT (Policy Manager/Director) – Council District 2 Office",
+   "department": "Mayor and City Council",
+   "location": "San Jose",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 69582.24,
+    "max": 102800.88,
+    "interval": "year"
+   },
+   "posted": "2026-12-18",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5586643-0",
+   "summary": "The City of San Jose, the Capital of Silicon Valley, is one of the nation's best managed cities and one of the top ten cities in which to live, work, and do business. Moreover, San Jose is the center of cultural, government and economic activity for the region. The employees of the City of San Jose have embraced the following values: Integrity, Innovation, Excellence, Collaboration, Respect and Ce",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "samtrans:5586137",
+   "agency": "samtrans",
+   "title": "Project Manager II",
+   "department": "Rail",
+   "location": "Millbrae, CA",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 143142,
+    "max": 200398,
+    "interval": "year"
+   },
+   "posted": "2026-12-18",
+   "closes": "2027-01-11",
+   "url": "https://www.governmentjobs.com/careers/smctd/jobs/5586137-0",
+   "summary": "The Project Manager II reports to the Director, Capital Program Delivery, and is responsible for developing, managing, and administering assigned Mid-range to small rail projects from design through construction phase for the Peninsula Corridor Joint Powers Board (Caltrain).",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "caltrans:543566",
+   "agency": "caltranshq",
+   "title": "Staff Materials Specialist",
+   "department": "MATERIALS AND RESEARCH ENGINEERING ASSOCIATE (SPECIALIST)",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 7492,
+    "max": 9379,
+    "interval": "month"
+   },
+   "posted": "2026-12-18",
+   "closes": "2026-12-28",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543566",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-19"
+  },
   {
    "id": "mtc:248",
    "agency": "mtc",
@@ -1430,30 +1550,6 @@
    "firstSeen": "2026-12-07"
   },
   {
-   "id": "santamonica:5561483",
-   "agency": "santamonica",
-   "title": "TRANSPORTATION PLANNING ASSISTANT",
-   "department": "Public Works",
-   "location": "City of Santa Monica",
-   "jobType": "Full-Time Regular",
-   "salary": {
-    "min": 45.01,
-    "max": 55.56,
-    "interval": "hour"
-   },
-   "posted": "2026-12-04",
-   "closes": "2026-12-18",
-   "url": "https://www.governmentjobs.com/careers/santamonica/jobs/5561483-0",
-   "summary": "Performs professional transportation planning duties in the planning, development and implementation of the City’s comprehensive transportation, traffic circulation, and public parking systems.",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-05"
-  },
-  {
    "id": "actransit:5434702",
    "agency": "actransit",
    "title": "Project Manager II (Capital Projects)",
@@ -1630,7 +1726,7 @@
     "interval": "month"
    },
    "posted": "2026-11-24",
-   "closes": "2026-12-18",
+   "closes": "2027-01-07",
    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541014",
    "summary": "",
    "internalOnly": false,
@@ -1664,30 +1760,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "metro:5555531",
-   "agency": "metro",
-   "title": "SENIOR MANAGER, TRANSPORTATION OPERATIONS",
-   "department": "OPERATIONS",
-   "location": "Los Angeles",
-   "jobType": "Regular Employee",
-   "salary": {
-    "min": 120556.8,
-    "max": 180835.2,
-    "interval": "year"
-   },
-   "posted": "2026-11-19",
-   "closes": "2026-12-18",
-   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5555531-0",
-   "summary": "Assists with the overall management of activities of an operating bus transportation division to ensure that all performance and safety measures are met; maintains adherence to Metro rules, policies, and procedures in support of the agency's goals and objectives, efficiency of operation, cost effectiveness, and positive management-labor relations. Recruitment Timelines: Exams are projected to be s",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-19"
   },
   {
    "id": "pasadena:5553175",
