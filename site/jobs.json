@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:46:19.444Z",
+ "updated": "2026-12-20T18:48:01.339Z",
  "regions": [
   {
    "id": "socal",
@@ -402,8 +402,8 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 13,
-   "listed": 4
+   "total": 10,
+   "listed": 3
   },
   {
    "id": "longbeach",
@@ -626,7 +626,7 @@
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 73,
+   "total": 72,
    "listed": 0
   },
   {
@@ -675,8 +675,8 @@
    "id": "mtc",
    "name": "MTC / ABAG (Bay Area Metro)",
    "ok": true,
-   "total": 6,
-   "listed": 4
+   "total": 5,
+   "listed": 3
   },
   {
    "id": "actransit",
@@ -703,15 +703,15 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 13,
+   "total": 11,
    "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 27,
-   "listed": 9
+   "total": 23,
+   "listed": 7
   }
  ],
  "jobs": [
@@ -1390,54 +1390,6 @@
    "firstSeen": "2026-12-09"
   },
   {
-   "id": "caltrans:542267",
-   "agency": "caltranshq",
-   "title": "Complete Streets Asset Management Branch Chief",
-   "department": "SENIOR LANDSCAPE ARCHITECT, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-12-09",
-   "closes": "2026-12-19",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542267",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-09"
-  },
-  {
-   "id": "caltrans:542271",
-   "agency": "caltranshq",
-   "title": "Innovation Engineer",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-12-09",
-   "closes": "2026-12-19",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542271",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-09"
-  },
-  {
    "id": "sf:3743990017327596",
    "agency": "sf",
    "title": "Off-Street Parking Manager - Streets Division - SF Municipal Transportation Agency (9174)",
@@ -1454,26 +1406,6 @@
     "pm"
    ],
    "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "mtc:249",
-   "agency": "mtc",
-   "title": "Planner/Analyst II",
-   "department": "",
-   "location": "San Francisco, CA, United States",
-   "jobType": "",
-   "salary": null,
-   "posted": "2026-12-08",
-   "closes": null,
-   "url": "https://iazcqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/249",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
    "region": "norcal",
    "firstSeen": "2026-12-08"
   },
@@ -1808,30 +1740,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-19"
-  },
-  {
-   "id": "caltrans:539119",
-   "agency": "caltrans7",
-   "title": "Area Engineer",
-   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Los Angeles County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-17",
-   "closes": "2026-12-19",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=539119",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-17"
   },
   {
    "id": "mtc:252",
