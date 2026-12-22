@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:14:00.769Z",
+ "updated": "2026-12-22T20:32:05.069Z",
  "regions": [
   {
    "id": "socal",
@@ -472,8 +472,8 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 183,
-   "listed": 14
+   "total": 179,
+   "listed": 13
   },
   {
    "id": "oakland",
@@ -667,8 +667,8 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 25,
-   "listed": 7
+   "total": 24,
+   "listed": 5
   }
  ],
  "jobs": [
@@ -1013,26 +1013,6 @@
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "sf:3743990017472476",
-   "agency": "sf",
-   "title": "PermitSF Portal Project Manager (1053 Technology Analyst/Designer-Senior)",
-   "department": "City Planning",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-16",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017472476",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-15"
-  },
-  {
    "id": "caltrans:542830",
    "agency": "caltrans7",
    "title": "Maintenance TMS Engineer",
@@ -1199,30 +1179,6 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "caltrans:542708",
-   "agency": "caltranshq",
-   "title": "ASSOCIATE TRANSPORTATION PLANNER",
-   "department": "",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 7328,
-    "max": 9178,
-    "interval": "month"
-   },
-   "posted": "2026-12-11",
-   "closes": "2026-12-21",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542708",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-11"
-  },
-  {
    "id": "metro:5576450",
    "agency": "metro",
    "title": "PROJECT MANAGER (COMPUTER AIDED DISPATCH)",
@@ -1337,30 +1293,6 @@
    "internalOnly": false,
    "categories": [
     "outreach"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "berkeley:5566661",
-   "agency": "berkeley",
-   "title": "Community Development Project Coordinator (Temporary)",
-   "department": "City-Wide",
-   "location": "Berkeley",
-   "jobType": "Temporary",
-   "salary": {
-    "min": 57.5367,
-    "max": 69.5663,
-    "interval": "hour"
-   },
-   "posted": "2026-12-07",
-   "closes": "2026-12-21",
-   "url": "https://www.governmentjobs.com/careers/berkeley/jobs/5566661-0",
-   "summary": "The City of Berkeley is seeking a temporary Community Development Project Coordinator (CDPC)! In this role, you will act as a project leader in the City's community development program activities. This class is responsible for coordinating various phases of projects, including initial planning, project approval, and implementing activities related to economic development, grant funding requests, c",
-   "internalOnly": false,
-   "categories": [
-    "pm"
    ],
    "core": false,
    "region": "norcal",
@@ -1761,30 +1693,6 @@
    "core": false,
    "region": "norcal",
    "firstSeen": "2026-11-14"
-  },
-  {
-   "id": "caltrans:538786",
-   "agency": "caltranshq",
-   "title": "Complete Streets Liaison",
-   "department": "SENIOR LANDSCAPE ARCHITECT, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-11-12",
-   "closes": "2026-12-21",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538786",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-12"
   },
   {
    "id": "caltrans:538743",
