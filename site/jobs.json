@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:32:05.069Z",
+ "updated": "2026-12-23T20:09:45.152Z",
  "regions": [
   {
    "id": "socal",
@@ -366,93 +366,107 @@
   {
    "id": "lacity",
    "name": "City of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 44,
+   "listed": 2
   },
   {
    "id": "lacounty",
    "name": "County of Los Angeles",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 415,
+   "listed": 10
   },
   {
    "id": "metro",
    "name": "LA Metro",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 2
   },
   {
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 1
   },
   {
    "id": "scag",
    "name": "Southern California Association of Governments",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 0,
+   "listed": 0
   },
   {
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 9,
+   "total": 12,
    "listed": 3
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 30,
+   "listed": 5
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 5
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 0
   },
   {
    "id": "glendale",
    "name": "City of Glendale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 6,
+   "listed": 1
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 11,
+   "listed": 0
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 9,
+   "listed": 2
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 6,
+   "listed": 0
   },
   {
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 28,
+   "listed": 6
   },
   {
    "id": "inglewood",
@@ -478,158 +492,184 @@
   {
    "id": "oakland",
    "name": "City of Oakland",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 39,
+   "listed": 3
   },
   {
    "id": "sanjose",
    "name": "City of San José",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 51,
+   "listed": 5
   },
   {
    "id": "santaclara",
    "name": "City of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 39,
+   "listed": 1
   },
   {
    "id": "emeryville",
    "name": "City of Emeryville",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 9,
+   "listed": 0
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 1
   },
   {
    "id": "fremont",
    "name": "City of Fremont",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 4
   },
   {
    "id": "hayward",
    "name": "City of Hayward",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 10,
+   "listed": 0
   },
   {
    "id": "alameda",
    "name": "City of Alameda",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 16,
+   "listed": 0
   },
   {
    "id": "richmond",
    "name": "City of Richmond",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 14,
+   "listed": 0
   },
   {
    "id": "concord",
    "name": "City of Concord",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 18,
+   "listed": 1
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 2,
+   "listed": 0
   },
   {
    "id": "paloalto",
    "name": "City of Palo Alto",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 12,
+   "listed": 0
   },
   {
    "id": "mountainview",
    "name": "City of Mountain View",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 23,
+   "listed": 3
   },
   {
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 22,
+   "listed": 0
   },
   {
    "id": "vallejo",
    "name": "City of Vallejo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "santarosa",
    "name": "City of Santa Rosa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 0
   },
   {
    "id": "petaluma",
    "name": "City of Petaluma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 3,
+   "listed": 0
   },
   {
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 51,
+   "listed": 0
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 82,
+   "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 77,
+   "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 39,
+   "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 31,
+   "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 57,
+   "listed": 2
   },
   {
    "id": "napa",
    "name": "County of Napa",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 17,
+   "listed": 2
   },
   {
    "id": "bart",
    "name": "BART",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 27,
+   "listed": 0
   },
   {
    "id": "vta",
    "name": "VTA (Santa Clara Valley Transportation Authority)",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 5,
+   "listed": 0
   },
   {
    "id": "mtc",
@@ -641,37 +681,304 @@
   {
    "id": "actransit",
    "name": "AC Transit",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 7,
+   "listed": 1
   },
   {
    "id": "samtrans",
    "name": "SamTrans / Caltrain",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 15,
+   "listed": 4
   },
   {
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "total": 8,
+   "listed": 2
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 10,
-   "listed": 4
+   "total": 11,
+   "listed": 5
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 24,
-   "listed": 5
+   "total": 23,
+   "listed": 3
   }
  ],
  "jobs": [
+  {
+   "id": "caltrans:544004",
+   "agency": "caltrans7",
+   "title": "Assistant District Division Chief",
+   "department": "PRINCIPAL TRANSPORTATION ENGINEER, CALTRANS",
+   "location": "Los Angeles County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 15263,
+    "max": 17336,
+    "interval": "month"
+   },
+   "posted": "2026-12-23",
+   "closes": "2027-01-08",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544004",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "caltrans:544012",
+   "agency": "caltrans4",
+   "title": "Senior Transportation Electrical Engineer",
+   "department": "SENIOR TRANSPORTATION ELECTRICAL ENGINEER (SUPERVISOR)",
+   "location": "Alameda County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-12-23",
+   "closes": "2027-01-07",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544012",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "metro:5573099",
+   "agency": "metro",
+   "title": "SENIOR DIRECTOR, CONSTRUCTION MANAGEMENT (HIGHWAYS)",
+   "department": "PROGRAM MANAGEMENT",
+   "location": "Los Angeles",
+   "jobType": "Regular Employee",
+   "salary": {
+    "min": 148200,
+    "max": 222268.8,
+    "interval": "year"
+   },
+   "posted": "2026-12-22",
+   "closes": "2027-01-15",
+   "url": "https://www.governmentjobs.com/careers/lametro/jobs/5573099-0",
+   "summary": "The Senior Director of Construction Management oversees, directs, and coordinates Metro’s capital project construction delivery. This role leads the execution of large-scale transportation, highway, infrastructure, and capital construction programs, ensuring full compliance with Caltrans and public agency requirements. The ideal candidate will demonstrate proven expertise in project controls, budg",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "glendale:5580200",
+   "agency": "glendale",
+   "title": "Hourly City Worker / Traffic Engineering",
+   "department": "Public Works Department",
+   "location": "613 E. Broadway, Room 100, Glendale",
+   "jobType": "Hourly - Part-time",
+   "salary": {
+    "min": 34.99,
+    "max": 34.99,
+    "interval": "hour"
+   },
+   "posted": "2026-12-21",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/glendaleca/jobs/5580200-0",
+   "summary": "THIS POSITION IS UNCLASSIFIED, NON-CIVIL SERVICE, HOURLY POSITION IN THE PUBLIC WORKS ENGINEERING DIVISION. Under supervision, this part-time position provides clerical, technical, administrative, and customer support to the Public Works Traffic Engineering Section in the administration of the City of Glendale’s Speed Safety Camera Program (AB 645), which is intended to reduce speeding and prevent",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "culvercity:5587585",
+   "agency": "culvercity",
+   "title": "Senior Civil Engineer",
+   "department": "Public Works",
+   "location": "City Hall, 9770 Culver Boulevard, Culver City, CA 90232",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 67.32,
+    "max": 82.17,
+    "interval": "hour"
+   },
+   "posted": "2026-12-21",
+   "closes": "2027-01-15",
+   "url": "https://www.governmentjobs.com/careers/culvercity/jobs/5587585-0",
+   "summary": "Culver City is a Charter City incorporated in 1917, and is a destination filled with outdoor cafes, unique shops and galleries opening onto pedestrian-friendly boulevards. Culver City has a dedicated staff of approximately 800 employees with an overall budget of approximately $370 million. The City provides a full range of municipal services including Fire, Police, Housing and Human Services, Plan",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "sanjose:5587405",
+   "agency": "sanjose",
+   "title": "Community Activity Worker (Community Outreach Associate) - Housing Department",
+   "department": "Housing",
+   "location": "San Jose",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 53748.24,
+    "max": 65410.8,
+    "interval": "year"
+   },
+   "posted": "2026-12-21",
+   "closes": "2027-01-04",
+   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5587405-0",
+   "summary": "The City of San José Housing Department is a leader in the development of affordable housing. Its mission is to strengthen and to revitalize our community through housing and neighborhood investment. The Housing Department provides loans for the development of affordable housing and manages a single-family portfolio of over 650 homes with a total value that exceeds $40 million. The Housing Departm",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "mountainview:5575004",
+   "agency": "mountainview",
+   "title": "Library Intern (Youth Services and Community Outreach)",
+   "department": "Library Department",
+   "location": "Mountain View Public Library",
+   "jobType": "Hourly (Intern)",
+   "salary": {
+    "min": 20.84,
+    "max": 40.19,
+    "interval": "hour"
+   },
+   "posted": "2026-12-21",
+   "closes": "2027-01-15",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5575004-0",
+   "summary": "We’re looking for a highly motivated, passionate, and detail-oriented individual to serve as an Intern in the Library Department’s Youth Services and Community Outreach Division. Working within a dynamic team environment, the Intern will support the development and implementation of the Library’s Lunch at the Library initiative, which brings library resources, free books, and educational enrichmen",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "mountainview:5573756",
+   "agency": "mountainview",
+   "title": "Public Works Intern (Transportation)",
+   "department": "Public Works Department",
+   "location": "Mountain View City Hall",
+   "jobType": "Hourly (Intern)",
+   "salary": {
+    "min": 20.84,
+    "max": 40.19,
+    "interval": "hour"
+   },
+   "posted": "2026-12-21",
+   "closes": "2027-01-15",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5573756-0",
+   "summary": "We’re looking for a highly motivated, passionate, and detail-oriented individual to serve as a Public Works Department Intern in the Transportation and Traffic Division. The Intern will join a fast-paced, dynamic team and receive hands-on training and support. Additionally, the intern will contribute to transportation programs, policies, and capital improvement projects while gaining experience in",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "mountainview:5573791",
+   "agency": "mountainview",
+   "title": "Public Works Intern (Traffic Engineering)",
+   "department": "Public Works Department",
+   "location": "Mountain View City Hall",
+   "jobType": "Hourly (Intern)",
+   "salary": {
+    "min": 20.84,
+    "max": 40.19,
+    "interval": "hour"
+   },
+   "posted": "2026-12-21",
+   "closes": "2027-01-15",
+   "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5573791-0",
+   "summary": "We’re looking for a highly motivated, passionate, and detail-oriented individual to serve as a Public Works Department Intern in the Traffic Engineering Division. The Intern will join a fast-paced, dynamic team and receive hands-on training and support while contributing to capital improvement projects and gaining experience in municipal engineering and project delivery. The position will mostly b",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "lacounty:5585533",
+   "agency": "lacounty",
+   "title": "Constituent Services Representative / Caseworker",
+   "department": "BOARD OF SUPERVISORS EXECUTIVE OFFICE",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 66776.64,
+    "max": 239379.84,
+    "interval": "year"
+   },
+   "posted": "2026-12-18",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5585533-0",
+   "summary": "The Office of Los Angeles County Supervisor María Elena Durazo is building a First District team committed to good jobs, equitable economic opportunity, responsive public services, and accountable government. The Office is recruiting Constituent Services Representatives to direct resident assistance and case resolution. Caseworkers help residents navigate County services and resolve individual con",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "lacounty:5585526",
+   "agency": "lacounty",
+   "title": "Field Deputy / Senior Field Representative",
+   "department": "BOARD OF SUPERVISORS EXECUTIVE OFFICE",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 66776.64,
+    "max": 239379.84,
+    "interval": "year"
+   },
+   "posted": "2026-12-18",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5585526-0",
+   "summary": "The Office of Los Angeles County Supervisor María Elena Durazo is building a First District team committed to good jobs, equitable economic opportunity, responsive public services, and accountable government. The Office is recruiting the office's principal community facing representatives in assigned geographic areas. Senior Field Representatives lead local relationships and coordinate complex com",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
   {
    "id": "sf:3743990017566232",
    "agency": "sf",
@@ -1107,30 +1414,6 @@
    "firstSeen": "2026-12-11"
   },
   {
-   "id": "caltrans:542669",
-   "agency": "caltrans7",
-   "title": "Supervisor, Field Office",
-   "department": "SENIOR TRANSPORTATION SURVEYOR (CALTRANS)",
-   "location": "Los Angeles County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 11437,
-    "max": 14315,
-    "interval": "month"
-   },
-   "posted": "2026-12-11",
-   "closes": "2026-12-22",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542669",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-11"
-  },
-  {
    "id": "napa:5577829",
    "agency": "napa",
    "title": "Planner III - PBES",
@@ -1381,54 +1664,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "caltrans:542037",
-   "agency": "caltranshq",
-   "title": "Office Chief, Traffic Management",
-   "department": "SUPERVISING TRANSPORTATION ENGINEER, CALTRANS",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 13892,
-    "max": 15782,
-    "interval": "month"
-   },
-   "posted": "2026-12-08",
-   "closes": "2026-12-22",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542037",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "caltrans:541425",
-   "agency": "caltranshq",
-   "title": "TRANSPORTATION ENGINEERING TECHNICIAN",
-   "department": "",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 4695,
-    "max": 7063,
-    "interval": "month"
-   },
-   "posted": "2026-12-07",
-   "closes": "2026-12-22",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541425",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-07"
   },
   {
    "id": "actransit:5434702",
