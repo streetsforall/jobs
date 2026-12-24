@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:09:45.152Z",
+ "updated": "2026-12-24T20:13:12.742Z",
  "regions": [
   {
    "id": "socal",
@@ -374,7 +374,7 @@
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 415,
+   "total": 418,
    "listed": 10
   },
   {
@@ -402,22 +402,22 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 12,
-   "listed": 3
+   "total": 15,
+   "listed": 4
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 30,
+   "total": 31,
    "listed": 5
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
    "ok": true,
-   "total": 18,
-   "listed": 5
+   "total": 20,
+   "listed": 4
   },
   {
    "id": "santamonica",
@@ -458,7 +458,7 @@
    "id": "beverlyhills",
    "name": "City of Beverly Hills",
    "ok": true,
-   "total": 6,
+   "total": 7,
    "listed": 0
   },
   {
@@ -479,14 +479,14 @@
    "id": "lbtransit",
    "name": "Long Beach Transit",
    "ok": true,
-   "total": 2,
+   "total": 3,
    "listed": 0
   },
   {
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 179,
+   "total": 177,
    "listed": 13
   },
   {
@@ -500,8 +500,8 @@
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 51,
-   "listed": 5
+   "total": 54,
+   "listed": 4
   },
   {
    "id": "santaclara",
@@ -514,14 +514,14 @@
    "id": "emeryville",
    "name": "City of Emeryville",
    "ok": true,
-   "total": 9,
+   "total": 10,
    "listed": 0
   },
   {
    "id": "berkeley",
    "name": "City of Berkeley",
    "ok": true,
-   "total": 18,
+   "total": 19,
    "listed": 1
   },
   {
@@ -570,7 +570,7 @@
    "id": "paloalto",
    "name": "City of Palo Alto",
    "ok": true,
-   "total": 12,
+   "total": 11,
    "listed": 0
   },
   {
@@ -584,7 +584,7 @@
    "id": "sunnyvale",
    "name": "City of Sunnyvale",
    "ok": true,
-   "total": 22,
+   "total": 21,
    "listed": 0
   },
   {
@@ -612,14 +612,14 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 51,
+   "total": 53,
    "listed": 0
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 82,
+   "total": 85,
    "listed": 0
   },
   {
@@ -633,7 +633,7 @@
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 39,
+   "total": 41,
    "listed": 1
   },
   {
@@ -647,7 +647,7 @@
    "id": "solano",
    "name": "County of Solano",
    "ok": true,
-   "total": 57,
+   "total": 59,
    "listed": 2
   },
   {
@@ -704,17 +704,89 @@
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
    "total": 11,
-   "listed": 5
+   "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 23,
-   "listed": 3
+   "total": 24,
+   "listed": 4
   }
  ],
  "jobs": [
+  {
+   "id": "lacounty:5564062",
+   "agency": "lacounty",
+   "title": "SECTION MANAGER, ADMINISTRATION, ISD (SUPPORT SERVICES, CAPITAL PROJECTS DIVISION)",
+   "department": "INTERNAL SERVICES",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 10174,
+    "max": 13711.1,
+    "interval": "month"
+   },
+   "posted": "2026-12-23",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5564062-0",
+   "summary": "EXAM NUMBER: W1093C WHEN TO SUBMIT YOUR APPLICATION: The application filing period will begin on Wednesday, December 23, 2026, at 6:00 p.m. (PT) – Continuous. We will keep accepting applications until the position is filled. The application window may close unexpectedly once we have enough qualified candidates. TYPE OF RECRUITMENT: OC - We welcome applications from everyone. OUT-OF-CLASS EXPERIENC",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "caltrans:544080",
+   "agency": "caltrans7",
+   "title": "Supervisor, East Field Office",
+   "department": "SENIOR TRANSPORTATION SURVEYOR (CALTRANS)",
+   "location": "Los Angeles County",
+   "jobType": "Permanent Fulltime, In Office",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-12-23",
+   "closes": "2027-01-04",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544080",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "caltrans:544088",
+   "agency": "caltranshq",
+   "title": "Training and communications Coordinator",
+   "department": "ANALYST II",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 6031,
+    "max": 7547,
+    "interval": "month"
+   },
+   "posted": "2026-12-23",
+   "closes": "2027-01-03",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544088",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-24"
+  },
   {
    "id": "caltrans:544004",
    "agency": "caltrans7",
@@ -1534,54 +1606,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "lacounty:5501401",
-   "agency": "lacounty",
-   "title": "TRANSPORTATION PLANNER",
-   "department": "PUBLIC WORKS",
-   "location": "Los Angeles County",
-   "jobType": "Full time",
-   "salary": {
-    "min": 7239.1,
-    "max": 9241,
-    "interval": "month"
-   },
-   "posted": "2026-12-09",
-   "closes": "2026-12-23",
-   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5501401-0",
-   "summary": "EXAM NUMBER C4446A FILING PERIOD We will be accepting online applications from Thursday, December 10, 2026, at 8:00 a.m. (PT) until, Wednesday, December 23, 2026, 5:00 p.m. (PT). All applications must be received before 5:00 p.m. (PT) on Wednesday December 23, 2026, to be accepted. TYPE OF RECRUITMENT We welcome applications from anyone. Why Work For Us? With almost 10 million residents, Los Angel",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "sanjose:5573740",
-   "agency": "sanjose",
-   "title": "Analyst I/II (Legislative Analyst) - Office of the City Clerk",
-   "department": "City Clerk",
-   "location": "San Jose",
-   "jobType": "Full-Time",
-   "salary": {
-    "min": 104504.4,
-    "max": 127021.44,
-    "interval": "year"
-   },
-   "posted": "2026-12-09",
-   "closes": "2026-12-23",
-   "url": "https://www.governmentjobs.com/careers/sanjoseca/jobs/5573740-0",
-   "summary": "The City of San José, the Capital of Silicon Valley, is one of the nation's best managed cities and one of the top ten cities in which to live, work, and do business. Moreover, San José is the center of cultural government and economic activity for the region. The employees of the City of San José have embraced the following values: Integrity, Innovation, Excellence, Collaboration, Respect and Cel",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-10"
-  },
-  {
    "id": "sf:3743990017343806",
    "agency": "sf",
    "title": "Transit Power Line Worker Supervisor II - SF Municipal Transportation Agency - (7274) (TPV- 170089)",
@@ -1636,30 +1660,6 @@
    "internalOnly": false,
    "categories": [
     "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-08"
-  },
-  {
-   "id": "caltrans:542110",
-   "agency": "caltrans4",
-   "title": "Transportation Party Chief",
-   "department": "TRANSPORTATION SURVEYOR PARTY CHIEF (CALTRANS)",
-   "location": "Alameda County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 10198,
-    "max": 12761,
-    "interval": "month"
-   },
-   "posted": "2026-12-08",
-   "closes": "2026-12-23",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542110",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
    ],
    "core": true,
    "region": "norcal",
@@ -2552,30 +2552,6 @@
     "engineering"
    ],
    "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "id": "pasadena:5461824",
-   "agency": "pasadena",
-   "title": "Senior GIS Analyst",
-   "department": "Information Technology",
-   "location": "Pasadena City Hall",
-   "jobType": "Full -Time",
-   "salary": {
-    "min": 106688,
-    "max": 133360,
-    "interval": "year"
-   },
-   "posted": "2026-08-27",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5461824-0",
-   "summary": "The City of Pasadena’s Department of Information Technology is currently seeking a Senior GIS Analyst to assist in the design, development, analysis, implementation, and maintenance of the city's Geographic Information System. Under general supervision, the Senior GIS Analyst performs professional duties in support of City and departmental GIS databases and geographic information systems capabilit",
-   "internalOnly": false,
-   "categories": [
-    "gis"
-   ],
-   "core": false,
    "region": "socal",
    "firstSeen": "2026-11-05"
   },
