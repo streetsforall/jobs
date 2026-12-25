@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:13:12.742Z",
+ "updated": "2026-12-25T20:04:58.866Z",
  "regions": [
   {
    "id": "socal",
@@ -409,15 +409,15 @@
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 31,
+   "total": 30,
    "listed": 5
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
    "ok": true,
-   "total": 20,
-   "listed": 4
+   "total": 18,
+   "listed": 2
   },
   {
    "id": "santamonica",
@@ -486,7 +486,7 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 177,
+   "total": 175,
    "listed": 13
   },
   {
@@ -612,7 +612,7 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 53,
+   "total": 51,
    "listed": 0
   },
   {
@@ -626,7 +626,7 @@
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 77,
+   "total": 76,
    "listed": 0
   },
   {
@@ -696,14 +696,14 @@
    "id": "goldengate",
    "name": "Golden Gate Bridge, Highway & Transportation District",
    "ok": true,
-   "total": 8,
-   "listed": 2
+   "total": 76,
+   "listed": 0
   },
   {
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 11,
+   "total": 10,
    "listed": 4
   },
   {
@@ -711,10 +711,35 @@
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
    "total": 24,
-   "listed": 4
+   "listed": 5
   }
  ],
  "jobs": [
+  {
+   "id": "caltrans:544213",
+   "agency": "caltranshq",
+   "title": "Program Management Coordinator/ Area Engineer (Specialist)",
+   "department": "SENIOR TRANSPORTATION ENGINEER, CALTRANS",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 11437,
+    "max": 14315,
+    "interval": "month"
+   },
+   "posted": "2026-12-24",
+   "closes": "2027-01-10",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544213",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering",
+    "pm"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-25"
+  },
   {
    "id": "lacounty:5564062",
    "agency": "lacounty",
@@ -1558,54 +1583,6 @@
    "firstSeen": "2026-12-10"
   },
   {
-   "id": "pasadena:5574252",
-   "agency": "pasadena",
-   "title": "Program Coordinator II (Public Health – Community Engagement Programs – Limited Term)",
-   "department": "Public Health",
-   "location": "City of Pasadena",
-   "jobType": "Limited Term",
-   "salary": {
-    "min": 97269,
-    "max": 121586,
-    "interval": "year"
-   },
-   "posted": "2026-12-10",
-   "closes": "2026-12-24",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574252-0",
-   "summary": "The Pasadena Public Health Department seeks a Program Coordinator II to lead the Community Engagement Program and establish consistent, data-driven approaches to stakeholder engagement across the City. This position will play a critical role in strengthening partnerships with community members, organizations, and City departments while enhancing public participation, improving communication, and p",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-10"
-  },
-  {
-   "id": "pasadena:5574596",
-   "agency": "pasadena",
-   "title": "Assistant Engineer (Capital Improvement Program)",
-   "department": "Public Works",
-   "location": "Pasadena City Hall",
-   "jobType": "Full -Time",
-   "salary": {
-    "min": 100044,
-    "max": 125055,
-    "interval": "year"
-   },
-   "posted": "2026-12-10",
-   "closes": "2026-12-24",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5574596-0",
-   "summary": "The City of Pasadena Public Works Department is currently seeking an Assistant Engineer. Under general supervision, this position performs a variety of professional engineering work in the field and office; coordinates, assists, assigns, and oversees the work of professional and technical staff in engineering activities; manages capital projects; and performs related work as assigned. Assistant En",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-12-10"
-  },
-  {
    "id": "sf:3743990017343806",
    "agency": "sf",
    "title": "Transit Power Line Worker Supervisor II - SF Municipal Transportation Agency - (7274) (TPV- 170089)",
@@ -1906,30 +1883,6 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "id": "goldengate:5545089",
-   "agency": "goldengate",
-   "title": "Ferry Maintenance Planner",
-   "department": "Ferry Division",
-   "location": "101 East Sir Francis Drake Blvd., Larkspur",
-   "jobType": "Regular, Full-Time",
-   "salary": {
-    "min": 59.08,
-    "max": 71.4,
-    "interval": "hour"
-   },
-   "posted": "2026-11-13",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/goldengate/jobs/5545089-0",
-   "summary": "Under general direction of the Ferry Maintenance Manager, this position will be responsible for developing and implementing comprehensive maintenance job plans for our fleet of passenger ferries and facilities. The Ferry Maintenance Planner is responsible for all aspects of the planning process with the goal of improving workforce productivity and work quality by eliminating potential delays and o",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-11-14"
-  },
-  {
    "id": "caltrans:538743",
    "agency": "caltranshq",
    "title": "Performance Engineer, Design Delegations",
@@ -2097,30 +2050,6 @@
    "closes": "2027-02-01",
    "url": "https://www.governmentjobs.com/careers/fremontca/jobs/5512067-0",
    "summary": "The City of Fremont's Public Works Department is recruiting for Associate Engineer - Civil (Development Section) VIEW OUR RECRUITMENT BROCHURE The Public Works Department - Engineering Division The Engineering Division, which falls under Public Works, consists of Design Engineering, Development Engineering, Construction, Civic Facilities, Transportation, Survey, and Real Property sections. The div",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-06"
-  },
-  {
-   "id": "goldengate:5489693",
-   "agency": "goldengate",
-   "title": "Manager of Traffic Engineering & Transit Facilities",
-   "department": "District Division",
-   "location": "1011 Andersen Drive, San Rafael",
-   "jobType": "Regular, Full-Time",
-   "salary": {
-    "min": 79.82,
-    "max": 96.46,
-    "interval": "hour"
-   },
-   "posted": "2026-09-22",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/goldengate/jobs/5489693-0",
-   "summary": "A leadership opportunity for an experienced professional in traffic engineering, transportation planning, and transit facilities, with a valid California Civil Engineer (C.E.) or Traffic Engineer (T.E.) license. Under general direction from the Director of Planning, manages projects, leads and supervises staff or consultants and performs difficult and complex traffic engineering and transit facili",
    "internalOnly": false,
    "categories": [
     "engineering"
