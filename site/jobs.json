@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:04:50.244Z",
+ "updated": "2026-12-27T19:06:33.009Z",
  "regions": [
   {
    "id": "socal",
@@ -402,7 +402,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 15,
+   "total": 14,
    "listed": 4
   },
   {
@@ -661,7 +661,7 @@
    "id": "bart",
    "name": "BART",
    "ok": true,
-   "total": 23,
+   "total": 22,
    "listed": 0
   },
   {
@@ -703,14 +703,14 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 10,
+   "total": 9,
    "listed": 4
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 24,
+   "total": 22,
    "listed": 5
   }
  ],
