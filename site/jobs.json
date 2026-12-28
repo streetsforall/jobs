@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:06:33.009Z",
+ "updated": "2026-12-28T23:56:19.592Z",
  "regions": [
   {
    "id": "socal",
@@ -374,7 +374,7 @@
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 418,
+   "total": 429,
    "listed": 10
   },
   {
@@ -395,7 +395,7 @@
    "id": "scag",
    "name": "Southern California Association of Governments",
    "ok": true,
-   "total": 0,
+   "total": 1,
    "listed": 0
   },
   {
@@ -409,21 +409,21 @@
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 30,
+   "total": 31,
    "listed": 5
   },
   {
    "id": "pasadena",
    "name": "City of Pasadena",
    "ok": true,
-   "total": 18,
+   "total": 19,
    "listed": 2
   },
   {
    "id": "santamonica",
    "name": "City of Santa Monica (incl. Big Blue Bus)",
    "ok": true,
-   "total": 7,
+   "total": 8,
    "listed": 0
   },
   {
@@ -465,7 +465,7 @@
    "id": "torrance",
    "name": "City of Torrance (incl. Torrance Transit)",
    "ok": true,
-   "total": 28,
+   "total": 29,
    "listed": 6
   },
   {
@@ -486,14 +486,14 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 175,
+   "total": 174,
    "listed": 13
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
    "ok": true,
-   "total": 39,
+   "total": 41,
    "listed": 3
   },
   {
@@ -521,8 +521,8 @@
    "id": "berkeley",
    "name": "City of Berkeley",
    "ok": true,
-   "total": 19,
-   "listed": 1
+   "total": 20,
+   "listed": 2
   },
   {
    "id": "fremont",
@@ -570,7 +570,7 @@
    "id": "paloalto",
    "name": "City of Palo Alto",
    "ok": true,
-   "total": 11,
+   "total": 12,
    "listed": 0
   },
   {
@@ -598,8 +598,8 @@
    "id": "santarosa",
    "name": "City of Santa Rosa",
    "ok": true,
-   "total": 7,
-   "listed": 0
+   "total": 9,
+   "listed": 1
   },
   {
    "id": "petaluma",
@@ -612,28 +612,28 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 51,
+   "total": 52,
    "listed": 0
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 85,
+   "total": 87,
    "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 76,
+   "total": 73,
    "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 41,
+   "total": 42,
    "listed": 1
   },
   {
@@ -661,7 +661,7 @@
    "id": "bart",
    "name": "BART",
    "ok": true,
-   "total": 22,
+   "total": 20,
    "listed": 0
   },
   {
@@ -704,17 +704,89 @@
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
    "total": 9,
-   "listed": 4
+   "listed": 5
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 22,
+   "total": 23,
    "listed": 5
   }
  ],
  "jobs": [
+  {
+   "id": "berkeley:5589655",
+   "agency": "berkeley",
+   "title": "Associate Transportation Engineer",
+   "department": "Public Works",
+   "location": "Berkeley",
+   "jobType": "Career",
+   "salary": {
+    "min": 68.9644,
+    "max": 83.3318,
+    "interval": "hour"
+   },
+   "posted": "2026-12-28",
+   "closes": "2027-01-18",
+   "url": "https://www.governmentjobs.com/careers/berkeley/jobs/5589655-0",
+   "summary": "The City of Berkeley invites you to apply for the position of Associate Transportation Engineer in the Public Works Department! The current vacancy is assigned to the Measure FF group within the Public Works Department and will function as a project manager and technical lead in the transportation engineering field to deliver a wide variety of capital improvement projects. Some key responsibilitie",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "santarosa:5584060",
+   "agency": "santarosa",
+   "title": "Assistant Engineer/Associate Civil Engineer (TPW)",
+   "department": "Transportation and Public Works",
+   "location": "MSCS-69 Stony Circle Santa Rosa",
+   "jobType": "Full-Time",
+   "salary": {
+    "min": 119860,
+    "max": 168884,
+    "interval": "year"
+   },
+   "posted": "2026-12-28",
+   "closes": "2027-01-17",
+   "url": "https://www.governmentjobs.com/careers/srcity/jobs/5584060-0",
+   "summary": "WE ARE CURRENTLY SEEKING ENGINEERS TO WORK COLLABORATIVELY WITH OUR TALENTED, INTERDISCIPLINARY TEAM IN PROVIDING CRITICAL SERVICES TO THE LOCAL COMMUNITY! Join a knowledgeable and motivated team who take pride in doing quality work! The City of Santa Rosa is committed to building a workforce reflective of our community and establishing a lasting culture of equity and belonging within our organiza",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "caltrans:544320",
+   "agency": "caltrans4",
+   "title": "Project Control Analyst II",
+   "department": "ANALYST II",
+   "location": "Alameda County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 6031,
+    "max": 7775,
+    "interval": "month"
+   },
+   "posted": "2026-12-28",
+   "closes": "2027-01-07",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544320",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "pm"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-28"
+  },
   {
    "id": "caltrans:544213",
    "agency": "caltranshq",
@@ -1029,30 +1101,6 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "lacounty:5585533",
-   "agency": "lacounty",
-   "title": "Constituent Services Representative / Caseworker",
-   "department": "BOARD OF SUPERVISORS EXECUTIVE OFFICE",
-   "location": "Los Angeles County",
-   "jobType": "Full time",
-   "salary": {
-    "min": 66776.64,
-    "max": 239379.84,
-    "interval": "year"
-   },
-   "posted": "2026-12-18",
-   "closes": "continuous",
-   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5585533-0",
-   "summary": "The Office of Los Angeles County Supervisor María Elena Durazo is building a First District team committed to good jobs, equitable economic opportunity, responsive public services, and accountable government. The Office is recruiting Constituent Services Representatives to direct resident assistance and case resolution. Caseworkers help residents navigate County services and resolve individual con",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-23"
-  },
-  {
    "id": "lacounty:5585526",
    "agency": "lacounty",
    "title": "Field Deputy / Senior Field Representative",
@@ -1068,6 +1116,30 @@
    "closes": "continuous",
    "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5585526-0",
    "summary": "The Office of Los Angeles County Supervisor María Elena Durazo is building a First District team committed to good jobs, equitable economic opportunity, responsive public services, and accountable government. The Office is recruiting the office's principal community facing representatives in assigned geographic areas. Senior Field Representatives lead local relationships and coordinate complex com",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "lacounty:5585533",
+   "agency": "lacounty",
+   "title": "Constituent Services Representative / Caseworker",
+   "department": "BOARD OF SUPERVISORS EXECUTIVE OFFICE",
+   "location": "Los Angeles County",
+   "jobType": "Full time",
+   "salary": {
+    "min": 66776.64,
+    "max": 239379.84,
+    "interval": "year"
+   },
+   "posted": "2026-12-18",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/lacounty/jobs/5585533-0",
+   "summary": "The Office of Los Angeles County Supervisor María Elena Durazo is building a First District team committed to good jobs, equitable economic opportunity, responsive public services, and accountable government. The Office is recruiting Constituent Services Representatives to direct resident assistance and case resolution. Caseworkers help residents navigate County services and resolve individual con",
    "internalOnly": false,
    "categories": [
     "outreach"
@@ -1301,30 +1373,6 @@
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "longbeach:5575401",
-   "agency": "longbeach",
-   "title": "PREPAREDNESS & COMMUNITY ENGAGEMENT COORDINATOR (COMMUNITY PROGRAM SPECIALIST IV)",
-   "department": "Health & Human Services - (UC)",
-   "location": "City of Long Beach",
-   "jobType": "Unclassified - Full-Time, Permanent",
-   "salary": {
-    "min": 38.48,
-    "max": 52.31,
-    "interval": "hour"
-   },
-   "posted": "2026-12-16",
-   "closes": "2027-01-04",
-   "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5575401-0",
-   "summary": "The City of Long Beach, Department of Health and Human Services is recruiting for one (1) unclassified, at-will, full-time Preparedness & Community Engagement Coordinator (Community Program Specialist IV) in the Public Health Emergency Management Division. Reporting to the Public Health Emergency Management Officer, the Preparedness & Community Engagement Coordinator leads initiatives to strengthe",
-   "internalOnly": false,
-   "categories": [
-    "outreach"
-   ],
-   "core": false,
-   "region": "socal",
-   "firstSeen": "2026-12-17"
-  },
-  {
    "id": "longbeach:5575530",
    "agency": "longbeach",
    "title": "COMMUNITY OUTREACH SPECIALIST (COMMUNITY PROGRAM SPECIALIST I)",
@@ -1340,6 +1388,30 @@
    "closes": "2027-01-04",
    "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5575530-0",
    "summary": "The City of Long Beach, Department of Health and Human Services is recruiting for one (1) full- time, unclassified, at-will Community Outreach Specialist (Community Program Specialist I) in the Public Health Emergency Management Division. Reporting to the Preparedness & Community Engagement Coordinator (Community Program Specialist IV), the Community Outreach Specialist will organize outreach even",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "socal",
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "longbeach:5575401",
+   "agency": "longbeach",
+   "title": "PREPAREDNESS & COMMUNITY ENGAGEMENT COORDINATOR (COMMUNITY PROGRAM SPECIALIST IV)",
+   "department": "Health & Human Services - (UC)",
+   "location": "City of Long Beach",
+   "jobType": "Unclassified - Full-Time, Permanent",
+   "salary": {
+    "min": 38.48,
+    "max": 52.31,
+    "interval": "hour"
+   },
+   "posted": "2026-12-16",
+   "closes": "2027-01-04",
+   "url": "https://www.governmentjobs.com/careers/longbeach/jobs/5575401-0",
+   "summary": "The City of Long Beach, Department of Health and Human Services is recruiting for one (1) unclassified, at-will, full-time Preparedness & Community Engagement Coordinator (Community Program Specialist IV) in the Public Health Emergency Management Division. Reporting to the Public Health Emergency Management Officer, the Preparedness & Community Engagement Coordinator leads initiatives to strengthe",
    "internalOnly": false,
    "categories": [
     "outreach"
