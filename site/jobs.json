@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:56:19.592Z",
+ "updated": "2026-12-29T21:30:29.570Z",
  "regions": [
   {
    "id": "socal",
@@ -374,7 +374,7 @@
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 429,
+   "total": 430,
    "listed": 10
   },
   {
@@ -402,14 +402,14 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 14,
-   "listed": 4
+   "total": 13,
+   "listed": 3
   },
   {
    "id": "longbeach",
    "name": "City of Long Beach",
    "ok": true,
-   "total": 31,
+   "total": 32,
    "listed": 5
   },
   {
@@ -500,7 +500,7 @@
    "id": "sanjose",
    "name": "City of San José",
    "ok": true,
-   "total": 54,
+   "total": 53,
    "listed": 4
   },
   {
@@ -521,7 +521,7 @@
    "id": "berkeley",
    "name": "City of Berkeley",
    "ok": true,
-   "total": 20,
+   "total": 18,
    "listed": 2
   },
   {
@@ -535,7 +535,7 @@
    "id": "hayward",
    "name": "City of Hayward",
    "ok": true,
-   "total": 10,
+   "total": 9,
    "listed": 0
   },
   {
@@ -570,7 +570,7 @@
    "id": "paloalto",
    "name": "City of Palo Alto",
    "ok": true,
-   "total": 12,
+   "total": 13,
    "listed": 0
   },
   {
@@ -612,42 +612,42 @@
    "id": "santaclaracounty",
    "name": "County of Santa Clara",
    "ok": true,
-   "total": 52,
+   "total": 51,
    "listed": 0
   },
   {
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 87,
+   "total": 88,
    "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 73,
+   "total": 72,
    "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 42,
+   "total": 39,
    "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
    "ok": true,
-   "total": 31,
+   "total": 28,
    "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
    "ok": true,
-   "total": 59,
+   "total": 58,
    "listed": 2
   },
   {
@@ -661,7 +661,7 @@
    "id": "bart",
    "name": "BART",
    "ok": true,
-   "total": 20,
+   "total": 18,
    "listed": 0
   },
   {
@@ -710,8 +710,8 @@
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 23,
-   "listed": 5
+   "total": 21,
+   "listed": 4
   }
  ],
  "jobs": [
@@ -1285,30 +1285,6 @@
    "firstSeen": "2026-12-19"
   },
   {
-   "id": "caltrans:543566",
-   "agency": "caltranshq",
-   "title": "Staff Materials Specialist",
-   "department": "MATERIALS AND RESEARCH ENGINEERING ASSOCIATE (SPECIALIST)",
-   "location": "Sacramento County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 7492,
-    "max": 9379,
-    "interval": "month"
-   },
-   "posted": "2026-12-18",
-   "closes": "2026-12-28",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=543566",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
-   "region": "norcal",
-   "firstSeen": "2026-12-19"
-  },
-  {
    "id": "mtc:248",
    "agency": "mtc",
    "title": "Legislation & Public Affairs Section Administrator",
@@ -1833,30 +1809,6 @@
    "core": false,
    "region": "socal",
    "firstSeen": "2026-11-27"
-  },
-  {
-   "id": "caltrans:541042",
-   "agency": "caltrans7",
-   "title": "Climate Change Senior Transportation Planner (Supervisor)",
-   "department": "SENIOR TRANSPORTATION PLANNER",
-   "location": "Los Angeles County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 8678,
-    "max": 10783,
-    "interval": "month"
-   },
-   "posted": "2026-11-25",
-   "closes": "2026-12-28",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541042",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-25"
   },
   {
    "id": "caltrans:541014",
