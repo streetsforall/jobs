@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:30:29.570Z",
+ "updated": "2026-12-30T20:52:48.987Z",
  "regions": [
   {
    "id": "socal",
@@ -374,7 +374,7 @@
    "id": "lacounty",
    "name": "County of Los Angeles",
    "ok": true,
-   "total": 430,
+   "total": 433,
    "listed": 10
   },
   {
@@ -388,7 +388,7 @@
    "id": "metrolink",
    "name": "Metrolink (SCRRA)",
    "ok": true,
-   "total": 3,
+   "total": 4,
    "listed": 1
   },
   {
@@ -402,7 +402,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 13,
+   "total": 12,
    "listed": 3
   },
   {
@@ -430,28 +430,28 @@
    "id": "glendale",
    "name": "City of Glendale",
    "ok": true,
-   "total": 6,
+   "total": 5,
    "listed": 1
   },
   {
    "id": "burbank",
    "name": "City of Burbank",
    "ok": true,
-   "total": 11,
-   "listed": 0
+   "total": 5,
+   "listed": 1
   },
   {
    "id": "culvercity",
    "name": "Culver City (incl. CityBus)",
    "ok": true,
-   "total": 9,
+   "total": 8,
    "listed": 2
   },
   {
    "id": "weho",
    "name": "City of West Hollywood",
    "ok": true,
-   "total": 3,
+   "total": 2,
    "listed": 0
   },
   {
@@ -472,7 +472,7 @@
    "id": "inglewood",
    "name": "City of Inglewood",
    "ok": true,
-   "total": 7,
+   "total": 1,
    "listed": 0
   },
   {
@@ -486,14 +486,14 @@
    "id": "sf",
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
-   "total": 174,
+   "total": 173,
    "listed": 13
   },
   {
    "id": "oakland",
    "name": "City of Oakland",
    "ok": true,
-   "total": 41,
+   "total": 42,
    "listed": 3
   },
   {
@@ -542,7 +542,7 @@
    "id": "alameda",
    "name": "City of Alameda",
    "ok": true,
-   "total": 16,
+   "total": 17,
    "listed": 0
   },
   {
@@ -556,14 +556,14 @@
    "id": "concord",
    "name": "City of Concord",
    "ok": true,
-   "total": 18,
+   "total": 15,
    "listed": 1
   },
   {
    "id": "walnutcreek",
    "name": "City of Walnut Creek",
    "ok": true,
-   "total": 2,
+   "total": 13,
    "listed": 0
   },
   {
@@ -619,35 +619,35 @@
    "id": "sanmateocounty",
    "name": "County of San Mateo",
    "ok": true,
-   "total": 88,
+   "total": 86,
    "listed": 0
   },
   {
    "id": "contracosta",
    "name": "County of Contra Costa",
    "ok": true,
-   "total": 72,
+   "total": 71,
    "listed": 0
   },
   {
    "id": "marin",
    "name": "County of Marin",
    "ok": true,
-   "total": 39,
+   "total": 36,
    "listed": 1
   },
   {
    "id": "sonoma",
    "name": "County of Sonoma",
    "ok": true,
-   "total": 28,
+   "total": 27,
    "listed": 0
   },
   {
    "id": "solano",
    "name": "County of Solano",
    "ok": true,
-   "total": 58,
+   "total": 57,
    "listed": 2
   },
   {
@@ -682,7 +682,7 @@
    "id": "actransit",
    "name": "AC Transit",
    "ok": true,
-   "total": 7,
+   "total": 6,
    "listed": 1
   },
   {
@@ -703,7 +703,7 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 9,
+   "total": 8,
    "listed": 5
   },
   {
@@ -711,10 +711,118 @@
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
    "total": 21,
-   "listed": 4
+   "listed": 5
   }
  ],
  "jobs": [
+  {
+   "id": "sf:3743990017669876",
+   "agency": "sf",
+   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Planning Intern (Level 1)",
+   "department": "Municipal Transportation Agency",
+   "location": "San Francisco, CA",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-12-30",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017669876",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "sf:3743990017669836",
+   "agency": "sf",
+   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (Level 1)",
+   "department": "Municipal Transportation Agency",
+   "location": "San Francisco, CA",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-12-30",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017669836",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "sf:3743990017669796",
+   "agency": "sf",
+   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2)",
+   "department": "Municipal Transportation Agency",
+   "location": "San Francisco, CA",
+   "jobType": "",
+   "salary": null,
+   "posted": "2026-12-30",
+   "closes": null,
+   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017669796",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "norcal",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "caltrans:544522",
+   "agency": "caltranshq",
+   "title": "Strategic Budget and Legislative Analyst",
+   "department": "ANALYST II",
+   "location": "Sacramento County",
+   "jobType": "Permanent Fulltime, Hybrid",
+   "salary": {
+    "min": 6031,
+    "max": 7547,
+    "interval": "month"
+   },
+   "posted": "2026-12-30",
+   "closes": "2027-01-09",
+   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544522",
+   "summary": "",
+   "internalOnly": false,
+   "categories": [
+    "outreach"
+   ],
+   "core": false,
+   "region": "norcal",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "burbank:5580200",
+   "agency": "burbank",
+   "title": "Hourly City Worker / Traffic Engineering",
+   "department": "Public Works Department",
+   "location": "613 E. Broadway, Room 100, Glendale",
+   "jobType": "Hourly - Part-time",
+   "salary": {
+    "min": 34.99,
+    "max": 34.99,
+    "interval": "hour"
+   },
+   "posted": "2026-12-21",
+   "closes": "continuous",
+   "url": "https://www.governmentjobs.com/careers/glendaleca/jobs/5580200-0",
+   "summary": "THIS POSITION IS UNCLASSIFIED, NON-CIVIL SERVICE, HOURLY POSITION IN THE PUBLIC WORKS ENGINEERING DIVISION. Under supervision, this part-time position provides clerical, technical, administrative, and customer support to the Public Works Traffic Engineering Section in the administration of the City of Glendale’s Speed Safety Camera Program (AB 645), which is intended to reduce speeding and prevent",
+   "internalOnly": false,
+   "categories": [
+    "engineering"
+   ],
+   "core": true,
+   "region": "socal",
+   "firstSeen": "2026-12-30"
+  },
   {
    "id": "berkeley:5589655",
    "agency": "berkeley",
@@ -1619,7 +1727,7 @@
     "interval": "year"
    },
    "posted": "2026-12-10",
-   "closes": "2026-12-29",
+   "closes": "2027-01-15",
    "url": "https://www.governmentjobs.com/careers/lametro/jobs/5576450-0",
    "summary": "To develop, manage, and administer all aspects of a project and ensure that projects are delivered on schedule and within budget. Manage principles, operational practices, and workflow dynamics of modern public safety dispatching and emergency communications centers. Recruitment Timelines: Interviews are projected to be scheduled for the week of January 11, 2027. These dates are subject to change.",
    "internalOnly": false,
@@ -1955,46 +2063,6 @@
    "firstSeen": "2026-11-12"
   },
   {
-   "id": "sf:3743990016732506",
-   "agency": "sf",
-   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Engineering Intern (Level 1)",
-   "department": "Municipal Transportation Agency",
-   "location": "San Francisco, CA",
-   "jobType": "",
-   "salary": null,
-   "posted": "2026-11-09",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016732506",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-09"
-  },
-  {
-   "id": "sf:3743990016714676",
-   "agency": "sf",
-   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5380 Planning Intern (Level 1)",
-   "department": "Municipal Transportation Agency",
-   "location": "San Francisco, CA",
-   "jobType": "",
-   "salary": null,
-   "posted": "2026-11-07",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714676",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-07"
-  },
-  {
    "id": "sf:3743990016714546",
    "agency": "sf",
    "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Engineering Intern (Level 2)",
@@ -2005,26 +2073,6 @@
    "posted": "2026-11-07",
    "closes": null,
    "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714546",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-11-07"
-  },
-  {
-   "id": "sf:3743990016714356",
-   "agency": "sf",
-   "title": "San Francisco Municipal Transportation Agency Student Intern Program, Summer 2027 – 5381 Planning Intern (Level 2)",
-   "department": "Municipal Transportation Agency",
-   "location": "San Francisco, CA",
-   "jobType": "",
-   "salary": null,
-   "posted": "2026-11-07",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990016714356",
    "summary": "",
    "internalOnly": false,
    "categories": [
