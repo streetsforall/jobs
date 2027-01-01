@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:01:52.158Z",
+ "updated": "2027-01-01T21:28:41.629Z",
  "regions": [
   {
    "id": "socal",
@@ -397,7 +397,7 @@
    "id": "caltrans7",
    "name": "Caltrans District 7 (LA & Ventura)",
    "ok": true,
-   "total": 12,
+   "total": 9,
    "listed": 3
   },
   {
@@ -473,7 +473,7 @@
    "name": "City & County of San Francisco (incl. SFMTA)",
    "ok": true,
    "total": 170,
-   "listed": 10
+   "listed": 8
   },
   {
    "id": "oakland",
@@ -660,14 +660,14 @@
    "id": "caltrans4",
    "name": "Caltrans District 4 (Bay Area)",
    "ok": true,
-   "total": 7,
-   "listed": 4
+   "total": 6,
+   "listed": 3
   },
   {
    "id": "caltranshq",
    "name": "Caltrans Headquarters (Sacramento)",
    "ok": true,
-   "total": 25,
+   "total": 26,
    "listed": 6
   }
  ],
@@ -709,26 +709,6 @@
     "pm"
    ],
    "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-31"
-  },
-  {
-   "id": "sf:3743990017673535",
-   "agency": "sf",
-   "title": "Exempt to Permanent – Planner II (5278) – Citywide (170380)",
-   "department": "Citywide",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-31",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017673535",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": false,
    "region": "norcal",
    "firstSeen": "2026-12-31"
   },
@@ -1466,26 +1446,6 @@
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "sf:3743990017484376",
-   "agency": "sf",
-   "title": "CIS Program Director (1070) – SF Municipal Transportation Agency – (169423)",
-   "department": "Municipal Transportation Agency",
-   "location": "San Francisco, CA",
-   "jobType": "Full-time",
-   "salary": null,
-   "posted": "2026-12-16",
-   "closes": null,
-   "url": "https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017484376",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "pm"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-16"
-  },
-  {
    "id": "caltrans:530221",
    "agency": "caltrans4",
    "title": "Field Survey Crew Chief",
@@ -1788,30 +1748,6 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "caltrans:540767",
-   "agency": "caltrans4",
-   "title": "Field Survey Crew Chief",
-   "department": "TRANSPORTATION SURVEYOR PARTY CHIEF (CALTRANS)",
-   "location": "Alameda County",
-   "jobType": "Permanent Fulltime, Hybrid",
-   "salary": {
-    "min": 10198,
-    "max": 12761,
-    "interval": "month"
-   },
-   "posted": "2026-12-01",
-   "closes": "2026-12-31",
-   "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=540767",
-   "summary": "",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "norcal",
-   "firstSeen": "2026-12-02"
-  },
-  {
    "id": "longbeach:5551691",
    "agency": "longbeach",
    "title": "CIVIL ENGINEERING ASSISTANT - NON-CAREER",
@@ -1882,30 +1818,6 @@
    "core": true,
    "region": "norcal",
    "firstSeen": "2026-11-23"
-  },
-  {
-   "id": "pasadena:5553175",
-   "agency": "pasadena",
-   "title": "Principal Engineer (City Traffic Engineer)",
-   "department": "Transportation",
-   "location": "City of Pasadena",
-   "jobType": "2025 - REGULAR FULLTIME 40+ HRS A WK",
-   "salary": {
-    "min": 157007,
-    "max": 196258,
-    "interval": "year"
-   },
-   "posted": "2026-11-19",
-   "closes": "2026-12-31",
-   "url": "https://www.governmentjobs.com/careers/pasadena/jobs/5553175-0",
-   "summary": "The City of Pasadena Department of Transportation is seeking a visionary Principal Traffic Engineer to lead, supervise, and manage the Mobility Engineering and Operations Division. This key leadership position oversees a multidisciplinary team of engineers and planners dedicated to implementing innovative, multimodal transportation solutions that address the City's evolving mobility needs. Respons",
-   "internalOnly": false,
-   "categories": [
-    "engineering"
-   ],
-   "core": true,
-   "region": "socal",
-   "firstSeen": "2026-11-19"
   },
   {
    "id": "oakland:5354877",
